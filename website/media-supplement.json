@@ -1,0 +1,16 @@
+{
+  "Cy3DView": [
+    "website/assets/screenshots/materials.webp",
+    "website/assets/screenshots/animation.webp",
+    "website/assets/screenshots/points.webp",
+    "website/assets/screenshots/splats.webp"
+  ],
+  "CyTools_VideoStudio": [
+    "app/Documentation/DocData/assets/transcode-workspace.png",
+    "assets/screenshots/windows-components-fr.png"
+  ],
+  "CyHub": [
+    "assets/screenshots/catalog.png",
+    "assets/screenshots/catalogue.png"
+  ]
+}

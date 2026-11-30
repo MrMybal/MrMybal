@@ -1,0 +1,3497 @@
+[
+  {
+    "id": "CyShaderForge",
+    "slug": "cyshaderforge",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyShaderForge",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": "RELEASE",
+    "version": "0.20.0",
+    "release": {
+      "tag": "v0.20.0",
+      "publishedAt": "2026-11-29T00:53:28Z",
+      "url": "https://github.com/MrMybal/CyShaderForge/releases/tag/v0.20.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyShaderForge-0.20.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyShaderForge/releases/download/v0.20.0/CyShaderForge-0.20.0-win-x64-setup.exe",
+          "bytes": 97077248,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyShaderForge-0.20.0-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyShaderForge/releases/download/v0.20.0/CyShaderForge-0.20.0-win-x64-portable.zip",
+          "bytes": 88875261,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Shaderixel",
+    "slug": "shaderixel",
+    "logo": "assets/projects/shaderixel/logo-14612448a6.png",
+    "screenshots": [
+      "assets/projects/shaderixel/view-1-ee4877d19f.webp",
+      "assets/projects/shaderixel/view-2-ad97c33b91.webp",
+      "assets/projects/shaderixel/view-3-aff7e06ba2.webp",
+      "assets/projects/shaderixel/view-4-4f52257355.webp"
+    ],
+    "repo": "https://github.com/MrMybal/Shaderixel",
+    "showcase": "https://mrmybal.github.io/Shaderixel/",
+    "manual": "https://mrmybal.github.io/Shaderixel/Documentation.html#/en/getting-started",
+    "license": "GPL-3.0-or-later",
+    "status": "ALPHA",
+    "version": "0.1.0-alpha.20261128",
+    "release": {
+      "tag": "v0.1.0-alpha.20261128",
+      "publishedAt": "2026-11-29T01:34:56Z",
+      "url": "https://github.com/MrMybal/Shaderixel/releases/tag/v0.1.0-alpha.20261128",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "Shaderixel-0.1.0-alpha.20261128-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/Shaderixel/releases/download/v0.1.0-alpha.20261128/Shaderixel-0.1.0-alpha.20261128-linux-x64-setup.run",
+          "bytes": 111052840,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Shaderixel-0.1.0-alpha.20261128-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/Shaderixel/releases/download/v0.1.0-alpha.20261128/Shaderixel-0.1.0-alpha.20261128-linux-x64-portable.zip",
+          "bytes": 111905547,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Shaderixel-0.1.0-alpha.20261128-linux-x64.deb",
+          "url": "https://github.com/MrMybal/Shaderixel/releases/download/v0.1.0-alpha.20261128/Shaderixel-0.1.0-alpha.20261128-linux-x64.deb",
+          "bytes": 84741314,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Shaderixel-0.1.0-alpha.20261128-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/Shaderixel/releases/download/v0.1.0-alpha.20261128/Shaderixel-0.1.0-alpha.20261128-win-x64-setup.exe",
+          "bytes": 144630784,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "Shaderixel-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/Shaderixel/releases/download/v0.1.0-alpha.20261128/Shaderixel-win-x64-websetup.exe",
+          "bytes": 14863360,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "Shaderixel-0.1.0-alpha.20261128-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/Shaderixel/releases/download/v0.1.0-alpha.20261128/Shaderixel-0.1.0-alpha.20261128-win-x64-portable.zip",
+          "bytes": 136143975,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ShaderixFrame",
+    "slug": "shaderixframe",
+    "logo": "assets/projects/shaderixframe/logo-f3840122ae.png",
+    "screenshots": [
+      "assets/projects/shaderixframe/view-1-e7155da377.png",
+      "assets/projects/shaderixframe/view-2-6cae272032.png",
+      "assets/projects/shaderixframe/view-3-5229c838f8.png",
+      "assets/projects/shaderixframe/view-4-7f133bb4bf.png",
+      "assets/projects/shaderixframe/view-5-98ea85bfad.png",
+      "assets/projects/shaderixframe/view-6-152297d897.png"
+    ],
+    "repo": "https://github.com/MrMybal/ShaderixFrame",
+    "showcase": "https://mrmybal.github.io/ShaderixFrame/?lang=en",
+    "manual": "https://mrmybal.github.io/ShaderixFrame/Documentation.html#/en/welcome",
+    "license": null,
+    "status": "ALPHA",
+    "version": "0.15.0-alpha.4",
+    "release": {
+      "tag": "v0.15.0-alpha.4",
+      "publishedAt": "2026-11-29T12:33:01Z",
+      "url": "https://github.com/MrMybal/ShaderixFrame/releases/tag/v0.15.0-alpha.4",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "ShaderixFrame-0.15.0-alpha.4-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-0.15.0-alpha.4-linux-x64-setup.run",
+          "bytes": 156569363,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "ShaderixFrame-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-linux-x64-websetup.run",
+          "bytes": 14747175,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "ShaderixFrame-0.15.0-alpha.4-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-0.15.0-alpha.4-linux-x64-portable.zip",
+          "bytes": 158236890,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "ShaderixFrame-0.15.0-alpha.4-linux-x64.deb",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-0.15.0-alpha.4-linux-x64.deb",
+          "bytes": 122987948,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "ShaderixFrame-0.15.0-alpha.4-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-0.15.0-alpha.4-win-x64-setup.exe",
+          "bytes": 36976640,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "ShaderixFrame-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-win-x64-websetup.exe",
+          "bytes": 14767616,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "ShaderixFrame-0.15.0-alpha.4-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/ShaderixFrame/releases/download/v0.15.0-alpha.4/ShaderixFrame-0.15.0-alpha.4-win-x64-portable.zip",
+          "bytes": 28557838,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyDaw",
+    "slug": "cydaw",
+    "logo": "assets/projects/cydaw/logo-125f5cebb4.png",
+    "screenshots": [
+      "assets/projects/cydaw/view-1-e25f9582e1.png",
+      "assets/projects/cydaw/view-2-19e479e28d.png",
+      "assets/projects/cydaw/view-3-6aff67fdde.png",
+      "assets/projects/cydaw/view-4-0c878e2009.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyDaw",
+    "showcase": "https://mrmybal.github.io/CyDaw/",
+    "manual": "https://mrmybal.github.io/CyDaw/manual/Documentation.html#/en/welcome",
+    "license": "AGPL-3.0",
+    "status": "ALPHA",
+    "version": "0.79.2",
+    "release": {
+      "tag": "v0.79.2",
+      "publishedAt": "2026-11-29T17:58:09Z",
+      "url": "https://github.com/MrMybal/CyDaw/releases/tag/v0.79.2",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyDaw-0.79.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-0.79.2-linux-x64-setup.run",
+          "bytes": 41189343,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDaw-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-linux-x64-websetup.run",
+          "bytes": 14747129,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDaw-0.79.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-0.79.2-linux-x64-portable.zip",
+          "bytes": 42236001,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDaw-0.79.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-0.79.2-linux-x64.deb",
+          "bytes": 26399524,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDaw-0.79.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-0.79.2-win-x64-setup.exe",
+          "bytes": 109152256,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDaw-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-win-x64-websetup.exe",
+          "bytes": 14869504,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDaw-0.79.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDaw/releases/download/v0.79.2/CyDaw-0.79.2-win-x64-portable.zip",
+          "bytes": 100724965,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyImgView",
+    "slug": "cyimgview",
+    "logo": "assets/projects/cyimgview/logo-db60ed51f9.png",
+    "screenshots": [
+      "assets/projects/cyimgview/view-1-5f8f51b7b8.png",
+      "assets/projects/cyimgview/view-2-987c183a21.png",
+      "assets/projects/cyimgview/view-3-540ea12bfa.png",
+      "assets/projects/cyimgview/view-4-fe9ebb73be.png",
+      "assets/projects/cyimgview/view-5-7e109602f1.png",
+      "assets/projects/cyimgview/view-6-fbe6cda5a6.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyImgView",
+    "showcase": "https://mrmybal.github.io/CyImgView/?lang=en",
+    "manual": "https://mrmybal.github.io/CyImgView/Documentation.html#/en/overview",
+    "license": "GPL-3.0",
+    "status": "ACTIVE DEVELOPMENT",
+    "version": "1.12.0",
+    "release": {
+      "tag": "v1.12.0",
+      "publishedAt": "2026-11-28T23:51:24Z",
+      "url": "https://github.com/MrMybal/CyImgView/releases/tag/v1.12.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyImgView-1.12.0-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-1.12.0-linux-x64-setup.run",
+          "bytes": 70371551,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImgView-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-linux-x64-websetup.run",
+          "bytes": 14260544,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImgView-1.12.0-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-1.12.0-linux-x64-portable.zip",
+          "bytes": 70543618,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImgView-1.12.0-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-1.12.0-linux-x64.deb",
+          "bytes": 53758242,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImgView-1.12.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-1.12.0-win-x64-setup.exe",
+          "bytes": 43981312,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImgView-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-win-x64-websetup.exe",
+          "bytes": 14919680,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImgView-1.12.0-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyImgView/releases/download/v1.12.0/CyImgView-1.12.0-win-x64-portable.zip",
+          "bytes": 35385729,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyAnnota",
+    "slug": "cyannota",
+    "logo": "assets/projects/cyannota/logo-cd8bdf9811.png",
+    "screenshots": [
+      "assets/projects/cyannota/view-1-794f2e6ba9.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyAnnota",
+    "showcase": "https://mrmybal.github.io/CyAnnota/",
+    "manual": null,
+    "license": "AGPL-3.0-only",
+    "status": "BETA",
+    "version": "0.4.6",
+    "release": {
+      "tag": "v0.4.6",
+      "publishedAt": "2026-11-29T12:16:14Z",
+      "url": "https://github.com/MrMybal/CyAnnota/releases/tag/v0.4.6",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyAnnota-0.4.6-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-0.4.6-linux-x64-setup.run",
+          "bytes": 196696846,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAnnota-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-linux-x64-websetup.run",
+          "bytes": 14747069,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAnnota-0.4.6-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-0.4.6-linux-x64-portable.zip",
+          "bytes": 197968729,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAnnota-0.4.6-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-0.4.6-linux-x64.deb",
+          "bytes": 145503924,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAnnota-0.4.6-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-0.4.6-win-x64-setup.exe",
+          "bytes": 188365824,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAnnota-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-win-x64-websetup.exe",
+          "bytes": 14767104,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAnnota-0.4.6-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyAnnota/releases/download/v0.4.6/CyAnnota-0.4.6-win-x64-portable.zip",
+          "bytes": 179921261,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyCapture",
+    "slug": "cycapture",
+    "logo": "assets/projects/cycapture/logo-7cbc0424e7.png",
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyCapture",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyCapture/Documentation.html#/en/getting-started",
+    "license": "AGPL-3.0-only",
+    "status": "BETA",
+    "version": "1.5.2",
+    "release": {
+      "tag": "v1.5.2",
+      "publishedAt": "2026-11-07T18:58:01Z",
+      "url": "https://github.com/MrMybal/CyCapture/releases/tag/v1.5.2",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyCapture-1.5.2-windows-x64-installer.exe",
+          "url": "https://github.com/MrMybal/CyCapture/releases/download/v1.5.2/CyCapture-1.5.2-windows-x64-installer.exe",
+          "bytes": 251504338,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCapture-1.5.2-windows-x64-portable-without-CyAnnota.exe",
+          "url": "https://github.com/MrMybal/CyCapture/releases/download/v1.5.2/CyCapture-1.5.2-windows-x64-portable-without-CyAnnota.exe",
+          "bytes": 149130180,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCapture-1.5.2-windows-x64-portable.exe",
+          "url": "https://github.com/MrMybal/CyCapture/releases/download/v1.5.2/CyCapture-1.5.2-windows-x64-portable.exe",
+          "bytes": 258489284,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_ImageStudio",
+    "slug": "cytools-imagestudio",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyTools_ImageStudio",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": "RELEASE",
+    "version": null,
+    "release": {
+      "tag": "v0.2.2",
+      "publishedAt": "2026-11-29T00:38:11Z",
+      "url": "https://github.com/MrMybal/CyTools_ImageStudio/releases/tag/v0.2.2",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_ImageStudio-0.2.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_ImageStudio/releases/download/v0.2.2/CyTools_ImageStudio-0.2.2-linux-x64-setup.run",
+          "bytes": 101322880,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_ImageStudio-0.2.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_ImageStudio/releases/download/v0.2.2/CyTools_ImageStudio-0.2.2-linux-x64-portable.zip",
+          "bytes": 104079683,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_ImageStudio-0.2.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_ImageStudio/releases/download/v0.2.2/CyTools_ImageStudio-0.2.2-linux-x64.deb",
+          "bytes": 72861140,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_ImageStudio-0.2.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_ImageStudio/releases/download/v0.2.2/CyTools_ImageStudio-0.2.2-win-x64-setup.exe",
+          "bytes": 67032576,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_ImageStudio-0.2.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_ImageStudio/releases/download/v0.2.2/CyTools_ImageStudio-0.2.2-win-x64-portable.zip",
+          "bytes": 58873336,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_VideoStudio",
+    "slug": "cytools-videostudio",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cytools-videostudio/view-1-1037c4ff7f.png",
+      "assets/projects/cytools-videostudio/view-3-6f01e3ee40.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_VideoStudio",
+    "showcase": null,
+    "manual": null,
+    "license": "AGPL-3.0-only",
+    "status": "IN DEVELOPMENT",
+    "version": "0.3.0",
+    "release": {
+      "tag": "v0.3.2",
+      "publishedAt": "2026-11-29T00:48:34Z",
+      "url": "https://github.com/MrMybal/CyTools_VideoStudio/releases/tag/v0.3.2",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_VideoStudio-0.3.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_VideoStudio/releases/download/v0.3.2/CyTools_VideoStudio-0.3.2-linux-x64-setup.run",
+          "bytes": 159494324,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_VideoStudio-0.3.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_VideoStudio/releases/download/v0.3.2/CyTools_VideoStudio-0.3.2-linux-x64-portable.zip",
+          "bytes": 162120454,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_VideoStudio-0.3.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_VideoStudio/releases/download/v0.3.2/CyTools_VideoStudio-0.3.2-linux-x64.deb",
+          "bytes": 114504676,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_VideoStudio-0.3.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_VideoStudio/releases/download/v0.3.2/CyTools_VideoStudio-0.3.2-win-x64-setup.exe",
+          "bytes": 327739392,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_VideoStudio-0.3.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_VideoStudio/releases/download/v0.3.2/CyTools_VideoStudio-0.3.2-win-x64-portable.zip",
+          "bytes": 319578517,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_Subtitle",
+    "slug": "cytools-subtitle",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cytools-subtitle/view-1-76ae459726.webp",
+      "assets/projects/cytools-subtitle/view-2-e60ec76da4.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_Subtitle",
+    "showcase": null,
+    "manual": null,
+    "license": "AGPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.7.6",
+    "release": {
+      "tag": "v0.7.6",
+      "publishedAt": "2026-11-29T00:43:28Z",
+      "url": "https://github.com/MrMybal/CyTools_Subtitle/releases/tag/v0.7.6",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_Subtitle-0.7.6-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_Subtitle/releases/download/v0.7.6/CyTools_Subtitle-0.7.6-linux-x64-setup.run",
+          "bytes": 240069028,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Subtitle-0.7.6-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_Subtitle/releases/download/v0.7.6/CyTools_Subtitle-0.7.6-linux-x64-portable.zip",
+          "bytes": 244685838,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Subtitle-0.7.6-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_Subtitle/releases/download/v0.7.6/CyTools_Subtitle-0.7.6-linux-x64.deb",
+          "bytes": 174412568,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Subtitle-0.7.6-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_Subtitle/releases/download/v0.7.6/CyTools_Subtitle-0.7.6-win-x64-setup.exe",
+          "bytes": 190670336,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Subtitle-0.7.6-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_Subtitle/releases/download/v0.7.6/CyTools_Subtitle-0.7.6-win-x64-portable.zip",
+          "bytes": 182688612,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_AudioStudio",
+    "slug": "cytools-audiostudio",
+    "logo": "assets/projects/cytools-audiostudio/logo-c3f0d1081c.png",
+    "screenshots": [
+      "assets/projects/cytools-audiostudio/view-1-b30baf4b83.webp",
+      "assets/projects/cytools-audiostudio/view-2-5ea7b51985.webp",
+      "assets/projects/cytools-audiostudio/view-3-b30193ba59.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_AudioStudio",
+    "showcase": "https://mrmybal.github.io/CyTools_AudioStudio/",
+    "manual": "https://mrmybal.github.io/CyTools_AudioStudio/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.1.9",
+    "release": {
+      "tag": "v0.1.9",
+      "publishedAt": "2026-11-29T01:08:43Z",
+      "url": "https://github.com/MrMybal/CyTools_AudioStudio/releases/tag/v0.1.9",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_AudioStudio-0.1.9-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_AudioStudio/releases/download/v0.1.9/CyTools_AudioStudio-0.1.9-linux-x64-setup.run",
+          "bytes": 313016183,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioStudio-0.1.9-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_AudioStudio/releases/download/v0.1.9/CyTools_AudioStudio-0.1.9-linux-x64-portable.zip",
+          "bytes": 318741896,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioStudio-0.1.9-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_AudioStudio/releases/download/v0.1.9/CyTools_AudioStudio-0.1.9-linux-x64.deb",
+          "bytes": 231888532,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioStudio-0.1.9-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_AudioStudio/releases/download/v0.1.9/CyTools_AudioStudio-0.1.9-win-x64-setup.exe",
+          "bytes": 219145216,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioStudio-0.1.9-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_AudioStudio/releases/download/v0.1.9/CyTools_AudioStudio-0.1.9-win-x64-portable.zip",
+          "bytes": 211220710,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_AudioLibrary",
+    "slug": "cytools-audiolibrary",
+    "logo": "assets/projects/cytools-audiolibrary/logo-2c53876c61.png",
+    "screenshots": [
+      "assets/projects/cytools-audiolibrary/view-1-6df65a2659.webp",
+      "assets/projects/cytools-audiolibrary/view-2-4511025d51.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_AudioLibrary",
+    "showcase": "https://mrmybal.github.io/CyTools_AudioLibrary/",
+    "manual": "https://mrmybal.github.io/CyTools_AudioLibrary/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.1.9",
+    "release": {
+      "tag": "v0.1.9",
+      "publishedAt": "2026-11-29T00:10:39Z",
+      "url": "https://github.com/MrMybal/CyTools_AudioLibrary/releases/tag/v0.1.9",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_AudioLibrary-0.1.9-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_AudioLibrary/releases/download/v0.1.9/CyTools_AudioLibrary-0.1.9-linux-x64-setup.run",
+          "bytes": 182834245,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioLibrary-0.1.9-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_AudioLibrary/releases/download/v0.1.9/CyTools_AudioLibrary-0.1.9-linux-x64-portable.zip",
+          "bytes": 185929730,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioLibrary-0.1.9-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_AudioLibrary/releases/download/v0.1.9/CyTools_AudioLibrary-0.1.9-linux-x64.deb",
+          "bytes": 134631094,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioLibrary-0.1.9-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_AudioLibrary/releases/download/v0.1.9/CyTools_AudioLibrary-0.1.9-win-x64-setup.exe",
+          "bytes": 140197376,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AudioLibrary-0.1.9-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_AudioLibrary/releases/download/v0.1.9/CyTools_AudioLibrary-0.1.9-win-x64-portable.zip",
+          "bytes": 132022912,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_MeshStudio",
+    "slug": "cytools-meshstudio",
+    "logo": "assets/projects/cytools-meshstudio/logo-944fd1a90e.png",
+    "screenshots": [
+      "assets/projects/cytools-meshstudio/view-1-63a62d550f.webp",
+      "assets/projects/cytools-meshstudio/view-2-460d1d7869.webp",
+      "assets/projects/cytools-meshstudio/view-3-bb186d9407.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_MeshStudio",
+    "showcase": "https://mrmybal.github.io/CyTools_MeshStudio/",
+    "manual": "https://mrmybal.github.io/CyTools_MeshStudio/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.1.8",
+    "release": {
+      "tag": "v0.1.8",
+      "publishedAt": "2026-11-29T00:26:42Z",
+      "url": "https://github.com/MrMybal/CyTools_MeshStudio/releases/tag/v0.1.8",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_MeshStudio-0.1.8-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_MeshStudio/releases/download/v0.1.8/CyTools_MeshStudio-0.1.8-linux-x64-setup.run",
+          "bytes": 127198215,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_MeshStudio-0.1.8-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_MeshStudio/releases/download/v0.1.8/CyTools_MeshStudio-0.1.8-linux-x64-portable.zip",
+          "bytes": 129390015,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_MeshStudio-0.1.8-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_MeshStudio/releases/download/v0.1.8/CyTools_MeshStudio-0.1.8-linux-x64.deb",
+          "bytes": 91668894,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_MeshStudio-0.1.8-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_MeshStudio/releases/download/v0.1.8/CyTools_MeshStudio-0.1.8-win-x64-setup.exe",
+          "bytes": 119455744,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_MeshStudio-0.1.8-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_MeshStudio/releases/download/v0.1.8/CyTools_MeshStudio-0.1.8-win-x64-portable.zip",
+          "bytes": 111174875,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_Storyboard",
+    "slug": "cytools-storyboard",
+    "logo": "assets/projects/cytools-storyboard/logo-bdb6ff6ff1.png",
+    "screenshots": [
+      "assets/projects/cytools-storyboard/view-1-07aea0c853.webp",
+      "assets/projects/cytools-storyboard/view-2-997c384766.webp",
+      "assets/projects/cytools-storyboard/view-3-ed23cd6034.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_Storyboard",
+    "showcase": "https://mrmybal.github.io/CyTools_Storyboard/",
+    "manual": "https://mrmybal.github.io/CyTools_Storyboard/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.2.7",
+    "release": {
+      "tag": "v0.2.7",
+      "publishedAt": "2026-11-29T00:28:47Z",
+      "url": "https://github.com/MrMybal/CyTools_Storyboard/releases/tag/v0.2.7",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_Storyboard-0.2.7-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_Storyboard/releases/download/v0.2.7/CyTools_Storyboard-0.2.7-linux-x64-setup.run",
+          "bytes": 173670900,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Storyboard-0.2.7-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_Storyboard/releases/download/v0.2.7/CyTools_Storyboard-0.2.7-linux-x64-portable.zip",
+          "bytes": 176089300,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Storyboard-0.2.7-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_Storyboard/releases/download/v0.2.7/CyTools_Storyboard-0.2.7-linux-x64.deb",
+          "bytes": 131143362,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Storyboard-0.2.7-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_Storyboard/releases/download/v0.2.7/CyTools_Storyboard-0.2.7-win-x64-setup.exe",
+          "bytes": 95758336,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_Storyboard-0.2.7-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_Storyboard/releases/download/v0.2.7/CyTools_Storyboard-0.2.7-win-x64-portable.zip",
+          "bytes": 87467142,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Cy3DView",
+    "slug": "cy3dview",
+    "logo": "assets/projects/cy3dview/logo-bb1f612d59.png",
+    "screenshots": [
+      "assets/projects/cy3dview/view-1-e0e600847c.webp",
+      "assets/projects/cy3dview/view-2-b936d7a74a.webp",
+      "assets/projects/cy3dview/view-3-6082affbad.webp",
+      "assets/projects/cy3dview/view-4-b7d641e979.webp",
+      "assets/projects/cy3dview/view-5-c574cda6d2.webp",
+      "assets/projects/cy3dview/view-6-9627816743.webp"
+    ],
+    "repo": "https://github.com/MrMybal/Cy3DView",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0",
+    "status": "RELEASE",
+    "version": "0.8.0",
+    "release": {
+      "tag": "v0.8.0",
+      "publishedAt": "2026-11-29T12:12:33Z",
+      "url": "https://github.com/MrMybal/Cy3DView/releases/tag/v0.8.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "Cy3DView-0.8.0-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-0.8.0-linux-x64-setup.run",
+          "bytes": 32195107,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Cy3DView-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-linux-x64-websetup.run",
+          "bytes": 14747854,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Cy3DView-0.8.0-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-0.8.0-linux-x64-portable.zip",
+          "bytes": 32583800,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Cy3DView-0.8.0-linux-x64.deb",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-0.8.0-linux-x64.deb",
+          "bytes": 19526302,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "Cy3DView-0.8.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-0.8.0-win-x64-setup.exe",
+          "bytes": 22593536,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "Cy3DView-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-win-x64-websetup.exe",
+          "bytes": 14880768,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "Cy3DView-0.8.0-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/Cy3DView/releases/download/v0.8.0/Cy3DView-0.8.0-win-x64-portable.zip",
+          "bytes": 14037804,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "LocalMeshZML",
+    "slug": "localmeshzml",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/LocalMeshZML",
+    "showcase": null,
+    "manual": null,
+    "license": "mit",
+    "status": "EXPERIMENTAL",
+    "version": "0.1.0",
+    "release": null
+  },
+  {
+    "id": "CyAIOrchestrator",
+    "slug": "cyaiorchestrator",
+    "logo": "assets/projects/cyaiorchestrator/logo-a03ba07dbe.png",
+    "screenshots": [
+      "assets/projects/cyaiorchestrator/view-1-b9ad3d0cf6.png",
+      "assets/projects/cyaiorchestrator/view-2-f769770d4a.png",
+      "assets/projects/cyaiorchestrator/view-3-9984755137.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyAIOrchestrator",
+    "showcase": "https://mrmybal.github.io/CyAIOrchestrator/?lang=en",
+    "manual": "https://mrmybal.github.io/CyAIOrchestrator/Documentation.html#/en/start",
+    "license": "AGPL-3.0-only",
+    "status": "ALPHA",
+    "version": "0.2.66",
+    "release": {
+      "tag": "v0.2.66",
+      "publishedAt": "2026-11-06T14:36:35Z",
+      "url": "https://github.com/MrMybal/CyAIOrchestrator/releases/tag/v0.2.66",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyAIOrchestrator-Setup-0.2.66.exe",
+          "url": "https://github.com/MrMybal/CyAIOrchestrator/releases/download/v0.2.66/CyAIOrchestrator-Setup-0.2.66.exe",
+          "bytes": 57488376,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_AIChat",
+    "slug": "cytools-aichat",
+    "logo": "assets/projects/cytools-aichat/logo-c3bf79ae28.png",
+    "screenshots": [
+      "assets/projects/cytools-aichat/view-1-c2283eaea6.webp",
+      "assets/projects/cytools-aichat/view-2-ceccbfe365.webp",
+      "assets/projects/cytools-aichat/view-3-9633d018e2.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_AIChat",
+    "showcase": "https://mrmybal.github.io/CyTools_AIChat/",
+    "manual": "https://mrmybal.github.io/CyTools_AIChat/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.2.6",
+    "release": {
+      "tag": "v0.2.6",
+      "publishedAt": "2026-11-29T00:27:21Z",
+      "url": "https://github.com/MrMybal/CyTools_AIChat/releases/tag/v0.2.6",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_AIChat-0.2.6-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_AIChat/releases/download/v0.2.6/CyTools_AIChat-0.2.6-linux-x64-setup.run",
+          "bytes": 103425469,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AIChat-0.2.6-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_AIChat/releases/download/v0.2.6/CyTools_AIChat-0.2.6-linux-x64-portable.zip",
+          "bytes": 105461658,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AIChat-0.2.6-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_AIChat/releases/download/v0.2.6/CyTools_AIChat-0.2.6-linux-x64.deb",
+          "bytes": 74813154,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AIChat-0.2.6-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_AIChat/releases/download/v0.2.6/CyTools_AIChat-0.2.6-win-x64-setup.exe",
+          "bytes": 70400000,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_AIChat-0.2.6-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_AIChat/releases/download/v0.2.6/CyTools_AIChat-0.2.6-win-x64-portable.zip",
+          "bytes": 62141033,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTools_PersonaRP",
+    "slug": "cytools-personarp",
+    "logo": "assets/projects/cytools-personarp/logo-41a5b1f9ed.png",
+    "screenshots": [
+      "assets/projects/cytools-personarp/view-1-5a25643da8.webp",
+      "assets/projects/cytools-personarp/view-2-9b2f40c0d7.webp",
+      "assets/projects/cytools-personarp/view-3-07adc054c4.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyTools_PersonaRP",
+    "showcase": "https://mrmybal.github.io/CyTools_PersonaRP/",
+    "manual": "https://mrmybal.github.io/CyTools_PersonaRP/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "EXPERIMENTAL",
+    "version": "0.1.9",
+    "release": {
+      "tag": "v0.1.9",
+      "publishedAt": "2026-11-29T00:47:07Z",
+      "url": "https://github.com/MrMybal/CyTools_PersonaRP/releases/tag/v0.1.9",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTools_PersonaRP-0.1.9-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.9/CyTools_PersonaRP-0.1.9-linux-x64-setup.run",
+          "bytes": 121971054,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_PersonaRP-0.1.9-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.9/CyTools_PersonaRP-0.1.9-linux-x64-portable.zip",
+          "bytes": 124068077,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_PersonaRP-0.1.9-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.9/CyTools_PersonaRP-0.1.9-linux-x64.deb",
+          "bytes": 92623650,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_PersonaRP-0.1.9-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.9/CyTools_PersonaRP-0.1.9-win-x64-setup.exe",
+          "bytes": 85636608,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTools_PersonaRP-0.1.9-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTools_PersonaRP/releases/download/v0.1.9/CyTools_PersonaRP-0.1.9-win-x64-portable.zip",
+          "bytes": 77381820,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyAICodex",
+    "slug": "cyaicodex",
+    "logo": "assets/projects/cyaicodex/logo-ab205db1e4.png",
+    "screenshots": [
+      "assets/projects/cyaicodex/view-1-6afb81fcc3.jpg",
+      "assets/projects/cyaicodex/view-2-fc31a14d65.jpg",
+      "assets/projects/cyaicodex/view-3-133ae30b1c.jpg"
+    ],
+    "repo": "https://github.com/MrMybal/CyAICodex",
+    "showcase": "https://mrmybal.github.io/CyAICodex/showcase/",
+    "manual": "https://mrmybal.github.io/CyAICodex/Documentation.html#/en/welcome",
+    "license": "AGPL-3.0-only",
+    "status": "BETA",
+    "version": "0.10.0",
+    "release": {
+      "tag": "v0.10.0",
+      "publishedAt": "2026-11-29T12:26:30Z",
+      "url": "https://github.com/MrMybal/CyAICodex/releases/tag/v0.10.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyAICodex-0.10.0-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyAICodex/releases/download/v0.10.0/CyAICodex-0.10.0-linux-x64-setup.run",
+          "bytes": 82609922,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAICodex-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyAICodex/releases/download/v0.10.0/CyAICodex-linux-x64-websetup.run",
+          "bytes": 14747272,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAICodex-0.10.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyAICodex/releases/download/v0.10.0/CyAICodex-0.10.0-win-x64-setup.exe",
+          "bytes": 47820800,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAICodex-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyAICodex/releases/download/v0.10.0/CyAICodex-win-x64-websetup.exe",
+          "bytes": 14871552,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyColabConnect",
+    "slug": "cycolabconnect",
+    "logo": "assets/projects/cycolabconnect/logo-5a626e2ef2.svg",
+    "screenshots": [
+      "assets/projects/cycolabconnect/view-1-5a626e2ef2.svg"
+    ],
+    "repo": "https://github.com/MrMybal/CyColabConnect",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-or-later",
+    "status": null,
+    "version": "0.4.0",
+    "release": {
+      "tag": "v0.4.0",
+      "publishedAt": "2026-11-29T01:22:30Z",
+      "url": "https://github.com/MrMybal/CyColabConnect/releases/tag/v0.4.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyColabConnect-0.4.0-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-0.4.0-linux-x64-setup.run",
+          "bytes": 72365098,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyColabConnect-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-linux-x64-websetup.run",
+          "bytes": 14747082,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyColabConnect-0.4.0-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-0.4.0-linux-x64-portable.zip",
+          "bytes": 72942630,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyColabConnect-0.4.0-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-0.4.0-linux-x64.deb",
+          "bytes": 59155520,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyColabConnect-0.4.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-0.4.0-win-x64-setup.exe",
+          "bytes": 66976768,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyColabConnect-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-win-x64-websetup.exe",
+          "bytes": 14774272,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyColabConnect-0.4.0-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyColabConnect/releases/download/v0.4.0/CyColabConnect-0.4.0-win-x64-portable.zip",
+          "bytes": 58586720,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyMD",
+    "slug": "cymd",
+    "logo": "assets/projects/cymd/logo-0e49c75126.png",
+    "screenshots": [
+      "assets/projects/cymd/view-1-049ac76714.jpg",
+      "assets/projects/cymd/view-2-7208a753ac.jpg",
+      "assets/projects/cymd/view-3-d6b3ca5d09.jpg"
+    ],
+    "repo": "https://github.com/MrMybal/CyMD",
+    "showcase": "https://mrmybal.github.io/CyMD/?lang=en",
+    "manual": "https://mrmybal.github.io/CyMD/Documentation/Documentation.html#/en/overview",
+    "license": "AGPL-3.0-only",
+    "status": "IN DEVELOPMENT",
+    "version": "0.1.8",
+    "release": {
+      "tag": "v0.1.8",
+      "publishedAt": "2026-11-29T00:59:14Z",
+      "url": "https://github.com/MrMybal/CyMD/releases/tag/v0.1.8",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyMD-0.1.8-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyMD/releases/download/v0.1.8/CyMD-0.1.8-linux-x64-setup.run",
+          "bytes": 136444361,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMD-0.1.8-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyMD/releases/download/v0.1.8/CyMD-0.1.8-linux-x64-portable.zip",
+          "bytes": 137253122,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMD-0.1.8-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyMD/releases/download/v0.1.8/CyMD-0.1.8-linux-x64.deb",
+          "bytes": 102014080,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMD-0.1.8-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyMD/releases/download/v0.1.8/CyMD-0.1.8-win-x64-setup.exe",
+          "bytes": 162667520,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMD-0.1.8-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyMD/releases/download/v0.1.8/CyMD-0.1.8-win-x64-portable.zip",
+          "bytes": 154112129,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTask",
+    "slug": "cytask",
+    "logo": "assets/projects/cytask/logo-ec52f603cc.png",
+    "screenshots": [
+      "assets/projects/cytask/view-1-5fd0ac0d83.png",
+      "assets/projects/cytask/view-2-3b0da75d84.png",
+      "assets/projects/cytask/view-3-2b88e0ae87.png",
+      "assets/projects/cytask/view-4-f386be26ec.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyTask",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyTask/Documentation.html#/en/getting-started",
+    "license": null,
+    "status": "IN DEVELOPMENT",
+    "version": "0.2.3",
+    "release": {
+      "tag": "v0.2.3",
+      "publishedAt": "2026-11-06T15:10:12Z",
+      "url": "https://github.com/MrMybal/CyTask/releases/tag/v0.2.3",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTask-0.2.3-setup-x64.exe",
+          "url": "https://github.com/MrMybal/CyTask/releases/download/v0.2.3/CyTask-0.2.3-setup-x64.exe",
+          "bytes": 147468087,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTask-0.2.3-portable-x64.exe",
+          "url": "https://github.com/MrMybal/CyTask/releases/download/v0.2.3/CyTask-0.2.3-portable-x64.exe",
+          "bytes": 147149153,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CySynck",
+    "slug": "cysynck",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cysynck/view-1-effd58a11d.png",
+      "assets/projects/cysynck/view-2-fc4f8518eb.png"
+    ],
+    "repo": "https://github.com/MrMybal/CySynck",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.41.0",
+    "release": {
+      "tag": "v0.41.0-preview.20261120",
+      "publishedAt": "2026-11-20T11:41:45Z",
+      "url": "https://github.com/MrMybal/CySynck/releases/tag/v0.41.0-preview.20261120",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CySynck-0.41.0-win64.zip",
+          "url": "https://github.com/MrMybal/CySynck/releases/download/v0.41.0-preview.20261120/CySynck-0.41.0-win64.zip",
+          "bytes": 6931789,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyWinTask",
+    "slug": "cywintask",
+    "logo": "assets/projects/cywintask/logo-a57a3297dc.png",
+    "screenshots": [
+      "assets/projects/cywintask/view-1-2908262d58.png",
+      "assets/projects/cywintask/view-2-b193094501.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyWinTask",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": "RELEASE",
+    "version": "0.12.0",
+    "release": {
+      "tag": "v0.12.0",
+      "publishedAt": "2026-11-29T12:20:40Z",
+      "url": "https://github.com/MrMybal/CyWinTask/releases/tag/v0.12.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyWinTask-0.12.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyWinTask/releases/download/v0.12.0/CyWinTask-0.12.0-win-x64-setup.exe",
+          "bytes": 95880192,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyWinTask-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyWinTask/releases/download/v0.12.0/CyWinTask-win-x64-websetup.exe",
+          "bytes": 14866432,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyWinTask-0.12.0-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyWinTask/releases/download/v0.12.0/CyWinTask-0.12.0-win-x64-portable.zip",
+          "bytes": 87358507,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyUrium",
+    "slug": "cyurium",
+    "logo": "assets/projects/cyurium/logo-fc254d0268.png",
+    "screenshots": [
+      "assets/projects/cyurium/view-1-01ee771a86.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyUrium",
+    "showcase": "https://mrmybal.github.io/CyUrium/",
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": "ALPHA",
+    "version": "0.5.0",
+    "release": {
+      "tag": "v0.5.0",
+      "publishedAt": "2026-11-29T01:37:42Z",
+      "url": "https://github.com/MrMybal/CyUrium/releases/tag/v0.5.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyUrium-0.5.0-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-0.5.0-linux-x64-setup.run",
+          "bytes": 19475403,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyUrium-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-linux-x64-websetup.run",
+          "bytes": 14746825,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyUrium-0.5.0-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-0.5.0-linux-x64-portable.zip",
+          "bytes": 19717169,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyUrium-0.5.0-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-0.5.0-linux-x64.deb",
+          "bytes": 9863672,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyUrium-0.5.0-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-0.5.0-win-x64-setup.exe",
+          "bytes": 179674624,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyUrium-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-win-x64-websetup.exe",
+          "bytes": 14841344,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyUrium-0.5.0-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyUrium/releases/download/v0.5.0/CyUrium-0.5.0-win-x64-portable.zip",
+          "bytes": 171159004,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyHub",
+    "slug": "cyhub",
+    "logo": "assets/projects/cyhub/logo-b67b78eaa0.png",
+    "screenshots": [
+      "assets/projects/cyhub/view-1-1488897673.png",
+      "assets/projects/cyhub/view-3-e6eb5c91cf.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyHub",
+    "showcase": null,
+    "manual": null,
+    "license": "mit",
+    "status": "IN DEVELOPMENT",
+    "version": "0.4.2",
+    "release": {
+      "tag": "v0.4.2",
+      "publishedAt": "2026-11-29T10:33:39Z",
+      "url": "https://github.com/MrMybal/CyHub/releases/tag/v0.4.2",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyHub-0.4.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-0.4.2-linux-x64-setup.run",
+          "bytes": 22037448,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyHub-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-linux-x64-websetup.run",
+          "bytes": 14746698,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyHub-0.4.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-0.4.2-linux-x64-portable.zip",
+          "bytes": 22348229,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyHub-0.4.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-0.4.2-linux-x64.deb",
+          "bytes": 10736386,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyHub-0.4.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-0.4.2-win-x64-setup.exe",
+          "bytes": 22531072,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyHub-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-win-x64-websetup.exe",
+          "bytes": 14838784,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyHub-0.4.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyHub/releases/download/v0.4.2/CyHub-0.4.2-win-x64-portable.zip",
+          "bytes": 14017844,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyVR_Player",
+    "slug": "cyvr-player",
+    "logo": "assets/projects/cyvr-player/logo-77faa33e17.png",
+    "screenshots": [
+      "assets/projects/cyvr-player/view-1-69243df448.png",
+      "assets/projects/cyvr-player/view-2-381b3a6096.png",
+      "assets/projects/cyvr-player/view-3-aaa6341955.png",
+      "assets/projects/cyvr-player/view-4-b5421faa96.png",
+      "assets/projects/cyvr-player/view-5-3ca74ba9a1.png",
+      "assets/projects/cyvr-player/view-6-39d9e83fbb.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyVR_Player",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": "BETA",
+    "version": "0.4.15-beta.1",
+    "release": {
+      "tag": "v0.4.15-beta.1",
+      "publishedAt": "2026-11-03T20:47:52Z",
+      "url": "https://github.com/MrMybal/CyVR_Player/releases/tag/v0.4.15-beta.1",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyVR_Player-0.4.15-beta.1-arm64.apk",
+          "url": "https://github.com/MrMybal/CyVR_Player/releases/download/v0.4.15-beta.1/CyVR_Player-0.4.15-beta.1-arm64.apk",
+          "bytes": 29890922,
+          "kind": "apk",
+          "platform": "Android / Quest",
+          "architecture": "arm64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyUI",
+    "slug": "cyui",
+    "logo": "assets/projects/cyui/logo-4b5d7c3ba6.svg",
+    "screenshots": [
+      "assets/projects/cyui/view-1-3217b353b7.png",
+      "assets/projects/cyui/view-2-aaff759c58.png",
+      "assets/projects/cyui/view-3-70f78c190a.png",
+      "assets/projects/cyui/view-4-01241194cb.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyUI",
+    "showcase": "https://mrmybal.github.io/CyUI/",
+    "manual": "https://mrmybal.github.io/CyUI/Documentation/Documentation.html#/en/overview",
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "1.3.0",
+    "release": {
+      "tag": "v1.2.0",
+      "publishedAt": "2026-11-02T22:26:02Z",
+      "url": "https://github.com/MrMybal/CyUI/releases/tag/v1.2.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyUI-Demo-1.2.0-windows-x64.zip",
+          "url": "https://github.com/MrMybal/CyUI/releases/download/v1.2.0/CyUI-Demo-1.2.0-windows-x64.zip",
+          "bytes": 5120966,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyDoc",
+    "slug": "cydoc",
+    "logo": "assets/projects/cydoc/logo-dfee18304d.png",
+    "screenshots": [
+      "assets/projects/cydoc/view-1-5129a0699a.webp",
+      "assets/projects/cydoc/view-2-2c7c919911.webp"
+    ],
+    "repo": "https://github.com/MrMybal/CyDoc",
+    "showcase": "https://mrmybal.github.io/CyDoc/",
+    "manual": "https://mrmybal.github.io/CyDoc/manual/Documentation.html#/en/overview",
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.2.0",
+    "release": {
+      "tag": "v0.2.1",
+      "publishedAt": "2026-11-29T02:09:38Z",
+      "url": "https://github.com/MrMybal/CyDoc/releases/tag/v0.2.1",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyDocStudio-0.2.1-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-0.2.1-linux-x64-setup.run",
+          "bytes": 484555536,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocStudio-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-linux-x64-websetup.run",
+          "bytes": 14736415,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocStudio-0.2.1-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-0.2.1-linux-x64-portable.zip",
+          "bytes": 489442800,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocStudio-0.2.1-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-0.2.1-linux-x64.deb",
+          "bytes": 359987284,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocStudio-0.2.1-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-0.2.1-win-x64-setup.exe",
+          "bytes": 288136192,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocStudio-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-win-x64-websetup.exe",
+          "bytes": 14839808,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocStudio-0.2.1-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDoc/releases/download/v0.2.1/CyDocStudio-0.2.1-win-x64-portable.zip",
+          "bytes": 279808968,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyVR_UI",
+    "slug": "cyvr-ui",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cyvr-ui/view-1-a251ddccc0.png",
+      "assets/projects/cyvr-ui/view-2-db814d7f74.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyVR_UI",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.9.1",
+    "release": {
+      "tag": "v0.8.0-test.1",
+      "publishedAt": "2026-10-30T18:50:30Z",
+      "url": "https://github.com/MrMybal/CyVR_UI/releases/tag/v0.8.0-test.1",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyVR_UI-0.8.0-test.1-arm64.apk",
+          "url": "https://github.com/MrMybal/CyVR_UI/releases/download/v0.8.0-test.1/CyVR_UI-0.8.0-test.1-arm64.apk",
+          "bytes": 13958256,
+          "kind": "apk",
+          "platform": "Android / Quest",
+          "architecture": "arm64"
+        },
+        {
+          "name": "CyVR_UI-0.8.0-test.1-panel-arm64.apk",
+          "url": "https://github.com/MrMybal/CyVR_UI/releases/download/v0.8.0-test.1/CyVR_UI-0.8.0-test.1-panel-arm64.apk",
+          "bytes": 4991230,
+          "kind": "apk",
+          "platform": "Android / Quest",
+          "architecture": "arm64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyToolsCore",
+    "slug": "cytoolscore",
+    "logo": "assets/projects/cytoolscore/logo-c21a2d8b42.png",
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyToolsCore",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": null,
+    "version": "0.14.2",
+    "release": {
+      "tag": "v0.11.0",
+      "publishedAt": "2026-11-19T23:28:48Z",
+      "url": "https://github.com/MrMybal/CyToolsCore/releases/tag/v0.11.0",
+      "prerelease": false,
+      "downloads": []
+    }
+  },
+  {
+    "id": "CyMCPSDK",
+    "slug": "cymcpsdk",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cymcpsdk/view-1-3affaeeba0.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyMCPSDK",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.7.5",
+    "release": {
+      "tag": "v0.5.6",
+      "publishedAt": "2026-11-19T17:11:24Z",
+      "url": "https://github.com/MrMybal/CyMCPSDK/releases/tag/v0.5.6",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyMCPSDK-ChatLab-0.5.6-windows-x64.zip",
+          "url": "https://github.com/MrMybal/CyMCPSDK/releases/download/v0.5.6/CyMCPSDK-ChatLab-0.5.6-windows-x64.zip",
+          "bytes": 2754557,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyUEMCPSDK",
+    "slug": "cyuemcpsdk",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyUEMCPSDK",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": "RELEASE",
+    "version": "0.7.2",
+    "release": {
+      "tag": "v0.1.9",
+      "publishedAt": "2026-11-01T18:05:27Z",
+      "url": "https://github.com/MrMybal/CyUEMCPSDK/releases/tag/v0.1.9",
+      "prerelease": false,
+      "downloads": []
+    }
+  },
+  {
+    "id": "CyEIP",
+    "slug": "cyeip",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyEIP",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.1.0",
+    "release": null
+  },
+  {
+    "id": "CyGameSDK",
+    "slug": "cygamesdk",
+    "logo": "assets/projects/cygamesdk/logo-8a995ffd6a.svg",
+    "screenshots": [
+      "assets/projects/cygamesdk/view-1-0701739f5b.png",
+      "assets/projects/cygamesdk/view-2-ac122be83c.png",
+      "assets/projects/cygamesdk/view-3-97ebdc6fd1.png",
+      "assets/projects/cygamesdk/view-4-c386462d5f.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyGameSDK",
+    "showcase": "https://mrmybal.github.io/CyGameSDK/",
+    "manual": "https://mrmybal.github.io/CyGameSDK/manual/Documentation.html#/en/overview",
+    "license": "MIT",
+    "status": "DEVELOPMENT PREVIEW",
+    "version": "0.32.0",
+    "release": {
+      "tag": "v0.32.0",
+      "publishedAt": "2026-11-20T11:30:17Z",
+      "url": "https://github.com/MrMybal/CyGameSDK/releases/tag/v0.32.0",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyGameSDK-0.32.0-windows-x64.zip",
+          "url": "https://github.com/MrMybal/CyGameSDK/releases/download/v0.32.0/CyGameSDK-0.32.0-windows-x64.zip",
+          "bytes": 17732423,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyCode",
+    "slug": "cycode",
+    "logo": "assets/projects/cycode/logo-2146e78b46.png",
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyCode",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyCode/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "DEVELOPMENT PREVIEW",
+    "version": "0.1.9",
+    "release": {
+      "tag": "v0.1.9",
+      "publishedAt": "2026-11-29T17:56:46Z",
+      "url": "https://github.com/MrMybal/CyCode/releases/tag/v0.1.9",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyCodeCore-0.1.9-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-0.1.9-linux-x64-setup.run",
+          "bytes": 30116668,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeCore-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-linux-x64-websetup.run",
+          "bytes": 14748216,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeCore-0.1.9-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-0.1.9-linux-x64-portable.zip",
+          "bytes": 31108792,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeCore-0.1.9-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-0.1.9-linux-x64.deb",
+          "bytes": 14328260,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeCore-0.1.9-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-0.1.9-win-x64-setup.exe",
+          "bytes": 41165824,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeCore-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-win-x64-websetup.exe",
+          "bytes": 14807040,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeCore-0.1.9-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyCode/releases/download/v0.1.9/CyCodeCore-0.1.9-win-x64-portable.zip",
+          "bytes": 32685035,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "Syrnck",
+    "slug": "syrnck",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/syrnck/view-1-609034c58d.png"
+    ],
+    "repo": "https://github.com/MrMybal/Syrnck",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "EXPERIMENTAL PROTOTYPE",
+    "version": "0.1.0",
+    "release": null
+  },
+  {
+    "id": "CyDSP",
+    "slug": "cydsp",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyDSP",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyDSP/Documentation.html#/en/overview",
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.4.6",
+    "release": null
+  },
+  {
+    "id": "CyAudioCore",
+    "slug": "cyaudiocore",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyAudioCore",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyAudioCore/#/en/overview",
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.2.0",
+    "release": null
+  },
+  {
+    "id": "CyCLAPBridge",
+    "slug": "cyclapbridge",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cyclapbridge/view-1-a95eaaf935.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyCLAPBridge",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyCLAPBridge/#/en/overview",
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.2.2",
+    "release": {
+      "tag": "v0.2.2",
+      "publishedAt": "2026-11-20T11:25:03Z",
+      "url": "https://github.com/MrMybal/CyCLAPBridge/releases/tag/v0.2.2",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyCLAPBridgeStudio-0.2.2-Windows-AMD64.zip",
+          "url": "https://github.com/MrMybal/CyCLAPBridge/releases/download/v0.2.2/CyCLAPBridgeStudio-0.2.2-Windows-AMD64.zip",
+          "bytes": 22109769,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyHWInfo",
+    "slug": "cyhwinfo",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cyhwinfo/view-1-0ca2267c3f.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyHWInfo",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.1.0",
+    "release": {
+      "tag": "v0.1.0",
+      "publishedAt": "2026-11-22T22:51:37Z",
+      "url": "https://github.com/MrMybal/CyHWInfo/releases/tag/v0.1.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyHWInfo-0.1.0-windows-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyHWInfo/releases/download/v0.1.0/CyHWInfo-0.1.0-windows-x64-setup.exe",
+          "bytes": 6226496,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zml_lib",
+    "slug": "zml-lib",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/zml_lib",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "zml_win",
+    "slug": "zml-win",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/zml-win/view-1-ae92a7e3ae.png"
+    ],
+    "repo": "https://github.com/MrMybal/zml_win",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "localmesh-engine_zml",
+    "slug": "localmesh-engine-zml",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/localmesh-engine-zml/view-1-a750cb4db4.png",
+      "assets/projects/localmesh-engine-zml/view-2-39e670854f.webp",
+      "assets/projects/localmesh-engine-zml/view-3-ca27dd4e7b.png",
+      "assets/projects/localmesh-engine-zml/view-4-86bace9052.png"
+    ],
+    "repo": "https://github.com/MrMybal/localmesh-engine_zml",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": "1.2.0-2E7D32",
+    "release": null
+  },
+  {
+    "id": "CyCodeIDE",
+    "slug": "cycodeide",
+    "logo": "assets/projects/cycodeide/logo-2146e78b46.png",
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyCodeIDE",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": "IN DEVELOPMENT",
+    "version": "0.2.6",
+    "release": {
+      "tag": "v0.2.6",
+      "publishedAt": "2026-11-29T01:41:54Z",
+      "url": "https://github.com/MrMybal/CyCodeIDE/releases/tag/v0.2.6",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyCodeIDE-0.2.6-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-0.2.6-linux-x64-setup.run",
+          "bytes": 45748452,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeIDE-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-linux-x64-websetup.run",
+          "bytes": 14747595,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeIDE-0.2.6-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-0.2.6-linux-x64-portable.zip",
+          "bytes": 46889315,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeIDE-0.2.6-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-0.2.6-linux-x64.deb",
+          "bytes": 26109744,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeIDE-0.2.6-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-0.2.6-win-x64-setup.exe",
+          "bytes": 50975232,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeIDE-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-win-x64-websetup.exe",
+          "bytes": 14802944,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeIDE-0.2.6-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyCodeIDE/releases/download/v0.2.6/CyCodeIDE-0.2.6-win-x64-portable.zip",
+          "bytes": 42500265,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyCodeReader",
+    "slug": "cycodereader",
+    "logo": "assets/projects/cycodereader/logo-7bd21a9155.png",
+    "screenshots": [
+      "assets/projects/cycodereader/view-1-a645550eb5.png",
+      "assets/projects/cycodereader/view-2-2011ea9d21.png",
+      "assets/projects/cycodereader/view-3-ff0adaacc9.png",
+      "assets/projects/cycodereader/view-4-6b356cfd26.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyCodeReader",
+    "showcase": "https://mrmybal.github.io/CyCodeReader/",
+    "manual": "https://mrmybal.github.io/CyCodeReader/Documentation.html#/en/overview",
+    "license": "GPL-3.0-only",
+    "status": "BETA",
+    "version": "0.1.11",
+    "release": {
+      "tag": "v0.1.11",
+      "publishedAt": "2026-11-29T12:23:27Z",
+      "url": "https://github.com/MrMybal/CyCodeReader/releases/tag/v0.1.11",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyCodeReader-0.1.11-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-0.1.11-linux-x64-setup.run",
+          "bytes": 26276297,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeReader-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-linux-x64-websetup.run",
+          "bytes": 14747313,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeReader-0.1.11-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-0.1.11-linux-x64-portable.zip",
+          "bytes": 26605712,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeReader-0.1.11-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-0.1.11-linux-x64.deb",
+          "bytes": 15765258,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeReader-0.1.11-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-0.1.11-win-x64-setup.exe",
+          "bytes": 25037824,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeReader-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-win-x64-websetup.exe",
+          "bytes": 14809600,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyCodeReader-0.1.11-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyCodeReader/releases/download/v0.1.11/CyCodeReader-0.1.11-win-x64-portable.zip",
+          "bytes": 16550555,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyRevision",
+    "slug": "cyrevision",
+    "logo": "assets/projects/cyrevision/logo-d2b229d8a7.png",
+    "screenshots": [
+      "assets/projects/cyrevision/view-1-b95304c172.png",
+      "assets/projects/cyrevision/view-2-7bcece2475.png",
+      "assets/projects/cyrevision/view-3-4f7b4e2024.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyRevision",
+    "showcase": "https://mrmybal.github.io/CyRevision/",
+    "manual": "https://mrmybal.github.io/CyRevision/manual/Documentation.html#/en/getting-started",
+    "license": "AGPL-3.0",
+    "status": "ALPHA",
+    "version": "0.1.38",
+    "release": {
+      "tag": "v0.1.38",
+      "publishedAt": "2026-11-29T01:36:44Z",
+      "url": "https://github.com/MrMybal/CyRevision/releases/tag/v0.1.38",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyRevision-0.1.38-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-0.1.38-linux-x64-setup.run",
+          "bytes": 205628969,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyRevision-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-linux-x64-websetup.run",
+          "bytes": 14747229,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyRevision-0.1.38-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-0.1.38-linux-x64-portable.zip",
+          "bytes": 207015567,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyRevision-0.1.38-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-0.1.38-linux-x64.deb",
+          "bytes": 153867016,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyRevision-0.1.38-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-0.1.38-win-x64-setup.exe",
+          "bytes": 216057856,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyRevision-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-win-x64-websetup.exe",
+          "bytes": 14860288,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyRevision-0.1.38-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyRevision/releases/download/v0.1.38/CyRevision-0.1.38-win-x64-portable.zip",
+          "bytes": 207584713,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyEngineHub",
+    "slug": "cyenginehub",
+    "logo": "assets/projects/cyenginehub/logo-80aa4da2ac.png",
+    "screenshots": [
+      "assets/projects/cyenginehub/view-1-619b407921.png",
+      "assets/projects/cyenginehub/view-2-ee9202e7d5.png",
+      "assets/projects/cyenginehub/view-3-f9213a0a80.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyEngineHub",
+    "showcase": "https://mrmybal.github.io/CyEngineHub/showcase/?lang=en",
+    "manual": "https://mrmybal.github.io/CyEngineHub/Documentation.html#/en/welcome",
+    "license": "GPL-3.0-only",
+    "status": "ALPHA",
+    "version": "2.0.0-alpha.48",
+    "release": {
+      "tag": "v2.0.0-alpha.48",
+      "publishedAt": "2026-11-29T12:20:57Z",
+      "url": "https://github.com/MrMybal/CyEngineHub/releases/tag/v2.0.0-alpha.48",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyEngineHub-2.0.0-alpha.48-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyEngineHub/releases/download/v2.0.0-alpha.48/CyEngineHub-2.0.0-alpha.48-win-x64-setup.exe",
+          "bytes": 172717568,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyEngineHub-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyEngineHub/releases/download/v2.0.0-alpha.48/CyEngineHub-win-x64-websetup.exe",
+          "bytes": 14797312,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyEngineHub-2.0.0-alpha.48-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyEngineHub/releases/download/v2.0.0-alpha.48/CyEngineHub-2.0.0-alpha.48-win-x64-portable.zip",
+          "bytes": 164291713,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyInsights",
+    "slug": "cyinsights",
+    "logo": "assets/projects/cyinsights/logo-72fa3a24b1.png",
+    "screenshots": [
+      "assets/projects/cyinsights/view-1-e0c54943f1.png",
+      "assets/projects/cyinsights/view-2-69a4311521.png",
+      "assets/projects/cyinsights/view-3-d9c449f9a9.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyInsights",
+    "showcase": "https://mrmybal.github.io/CyInsights/",
+    "manual": "https://mrmybal.github.io/CyInsights/Documentation.html#/en/welcome",
+    "license": "AGPL-3.0-or-later",
+    "status": "ALPHA",
+    "version": "0.2.2-alpha.9",
+    "release": {
+      "tag": "v0.2.2-alpha.9",
+      "publishedAt": "2026-11-29T12:11:10Z",
+      "url": "https://github.com/MrMybal/CyInsights/releases/tag/v0.2.2-alpha.9",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyInsights-v0.2.2-alpha.9-Quest-Standard-arm64.apk",
+          "url": "https://github.com/MrMybal/CyInsights/releases/download/v0.2.2-alpha.9/CyInsights-v0.2.2-alpha.9-Quest-Standard-arm64.apk",
+          "bytes": 3734422,
+          "kind": "apk",
+          "platform": "Android / Quest",
+          "architecture": "arm64"
+        },
+        {
+          "name": "CyInsights-v0.2.2-alpha.9-Quest-Vulkan-arm64.apk",
+          "url": "https://github.com/MrMybal/CyInsights/releases/download/v0.2.2-alpha.9/CyInsights-v0.2.2-alpha.9-Quest-Vulkan-arm64.apk",
+          "bytes": 4140012,
+          "kind": "apk",
+          "platform": "Android / Quest",
+          "architecture": "arm64"
+        },
+        {
+          "name": "CyInsights-0.2.2-alpha.9-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyInsights/releases/download/v0.2.2-alpha.9/CyInsights-0.2.2-alpha.9-win-x64-setup.exe",
+          "bytes": 25384960,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyInsights-0.2.2-alpha.9-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyInsights/releases/download/v0.2.2-alpha.9/CyInsights-0.2.2-alpha.9-win-x64-portable.zip",
+          "bytes": 16933021,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyUEDIFF",
+    "slug": "cyuediff",
+    "logo": "assets/projects/cyuediff/logo-0014f02904.svg",
+    "screenshots": [
+      "assets/projects/cyuediff/view-1-d7ce1c51bc.png",
+      "assets/projects/cyuediff/view-2-d74d504339.png",
+      "assets/projects/cyuediff/view-3-bde7a7b121.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyUEDIFF",
+    "showcase": "https://mrmybal.github.io/CyUEDIFF/?lang=en",
+    "manual": "https://mrmybal.github.io/CyUEDIFF/guide.html?lang=en#start",
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.202.0",
+    "release": null
+  },
+  {
+    "id": "CyDecompilator",
+    "slug": "cydecompilator",
+    "logo": "assets/projects/cydecompilator/logo-74de810c8b.png",
+    "screenshots": [
+      "assets/projects/cydecompilator/view-1-a30b313d2d.png",
+      "assets/projects/cydecompilator/view-2-9a1dac7f9d.png",
+      "assets/projects/cydecompilator/view-3-d0780bec71.png",
+      "assets/projects/cydecompilator/view-4-715a3bc343.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyDecompilator",
+    "showcase": "https://mrmybal.github.io/CyDecompilator/?lang=en",
+    "manual": "https://mrmybal.github.io/CyDecompilator/manual/Documentation.html#/en/start",
+    "license": "GPL-3.0-only",
+    "status": "IN DEVELOPMENT",
+    "version": "1.5.6",
+    "release": {
+      "tag": "v1.5.6",
+      "publishedAt": "2026-11-29T12:44:56Z",
+      "url": "https://github.com/MrMybal/CyDecompilator/releases/tag/v1.5.6",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyDecompilator-1.5.6-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-1.5.6-linux-x64-setup.run",
+          "bytes": 114222923,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDecompilator-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-linux-x64-websetup.run",
+          "bytes": 14734740,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDecompilator-1.5.6-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-1.5.6-linux-x64-portable.zip",
+          "bytes": 116650887,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDecompilator-1.5.6-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-1.5.6-linux-x64.deb",
+          "bytes": 82823264,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDecompilator-1.5.6-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-1.5.6-win-x64-setup.exe",
+          "bytes": 78918144,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDecompilator-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-win-x64-websetup.exe",
+          "bytes": 14730752,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDecompilator-1.5.6-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDecompilator/releases/download/v1.5.6/CyDecompilator-1.5.6-win-x64-portable.zip",
+          "bytes": 70826525,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyGPUInspector",
+    "slug": "cygpuinspector",
+    "logo": "assets/projects/cygpuinspector/logo-7011d3049a.png",
+    "screenshots": [
+      "assets/projects/cygpuinspector/view-1-72192cc2eb.png",
+      "assets/projects/cygpuinspector/view-2-f22ddb1afe.png",
+      "assets/projects/cygpuinspector/view-3-b0e1478266.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyGPUInspector",
+    "showcase": "https://mrmybal.github.io/CyGPUInspector/?lang=en",
+    "manual": "https://mrmybal.github.io/CyGPUInspector/manual/Documentation.html#/en/welcome",
+    "license": "AGPL-3.0-or-later",
+    "status": "ALPHA — EXPERIMENTAL",
+    "version": "0.5.3",
+    "release": {
+      "tag": "v0.5.3",
+      "publishedAt": "2026-11-29T12:15:50Z",
+      "url": "https://github.com/MrMybal/CyGPUInspector/releases/tag/v0.5.3",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyGPUInspector-0.5.3-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyGPUInspector/releases/download/v0.5.3/CyGPUInspector-0.5.3-win-x64-setup.exe",
+          "bytes": 52440064,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyGPUInspector-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyGPUInspector/releases/download/v0.5.3/CyGPUInspector-win-x64-websetup.exe",
+          "bytes": 14887424,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyGPUInspector-0.5.3-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyGPUInspector/releases/download/v0.5.3/CyGPUInspector-0.5.3-win-x64-portable.zip",
+          "bytes": 43878817,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyVR_QuestDev",
+    "slug": "cyvr-questdev",
+    "logo": "assets/projects/cyvr-questdev/logo-6bd9a83bd8.png",
+    "screenshots": [
+      "assets/projects/cyvr-questdev/view-1-c7c604e678.png",
+      "assets/projects/cyvr-questdev/view-2-5a7720f2a4.png",
+      "assets/projects/cyvr-questdev/view-3-0634c29917.jpg"
+    ],
+    "repo": "https://github.com/MrMybal/CyVR_QuestDev",
+    "showcase": "https://mrmybal.github.io/CyVR_QuestDev/",
+    "manual": "https://mrmybal.github.io/CyVR_QuestDev/manual/Documentation.html#/en/quickstart",
+    "license": "GPL-3.0-only",
+    "status": "ALPHA",
+    "version": "0.10.0-alpha.2",
+    "release": {
+      "tag": "v0.10.0-alpha.2",
+      "publishedAt": "2026-11-29T12:03:44Z",
+      "url": "https://github.com/MrMybal/CyVR_QuestDev/releases/tag/v0.10.0-alpha.2",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyVR_QuestDev-0.10.0-alpha.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyVR_QuestDev/releases/download/v0.10.0-alpha.2/CyVR_QuestDev-0.10.0-alpha.2-win-x64-setup.exe",
+          "bytes": 59315712,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyVR_QuestDev-0.10.0-alpha.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyVR_QuestDev/releases/download/v0.10.0-alpha.2/CyVR_QuestDev-0.10.0-alpha.2-win-x64-portable.zip",
+          "bytes": 50845695,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyModelHub",
+    "slug": "cymodelhub",
+    "logo": "assets/projects/cymodelhub/logo-c85bf60ab3.png",
+    "screenshots": [
+      "assets/projects/cymodelhub/view-1-a62c4a85a5.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyModelHub",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": "RELEASE",
+    "version": "0.1.4",
+    "release": {
+      "tag": "v0.1.4",
+      "publishedAt": "2026-11-29T00:28:24Z",
+      "url": "https://github.com/MrMybal/CyModelHub/releases/tag/v0.1.4",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyModelHub-0.1.4-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-0.1.4-linux-x64-setup.run",
+          "bytes": 20438475,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyModelHub-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-linux-x64-websetup.run",
+          "bytes": 14747048,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyModelHub-0.1.4-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-0.1.4-linux-x64-portable.zip",
+          "bytes": 20680618,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyModelHub-0.1.4-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-0.1.4-linux-x64.deb",
+          "bytes": 10490402,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyModelHub-0.1.4-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-0.1.4-win-x64-setup.exe",
+          "bytes": 18866688,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyModelHub-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-win-x64-websetup.exe",
+          "bytes": 14837248,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyModelHub-0.1.4-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyModelHub/releases/download/v0.1.4/CyModelHub-0.1.4-win-x64-portable.zip",
+          "bytes": 10349738,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyMCPHub",
+    "slug": "cymcphub",
+    "logo": "assets/projects/cymcphub/logo-6035d37c46.png",
+    "screenshots": [
+      "assets/projects/cymcphub/view-1-73ece44f02.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyMCPHub",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": null,
+    "version": "0.3.5",
+    "release": {
+      "tag": "v0.3.5",
+      "publishedAt": "2026-11-29T09:24:38Z",
+      "url": "https://github.com/MrMybal/CyMCPHub/releases/tag/v0.3.5",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyMCPHub-0.3.5-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyMCPHub/releases/download/v0.3.5/CyMCPHub-0.3.5-linux-x64-setup.run",
+          "bytes": 21753704,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMCPHub-0.3.5-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyMCPHub/releases/download/v0.3.5/CyMCPHub-0.3.5-linux-x64-portable.zip",
+          "bytes": 22038563,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMCPHub-0.3.5-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyMCPHub/releases/download/v0.3.5/CyMCPHub-0.3.5-linux-x64.deb",
+          "bytes": 11564964,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMCPHub-0.3.5-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyMCPHub/releases/download/v0.3.5/CyMCPHub-0.3.5-win-x64-setup.exe",
+          "bytes": 19650048,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyMCPHub-0.3.5-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyMCPHub/releases/download/v0.3.5/CyMCPHub-0.3.5-win-x64-portable.zip",
+          "bytes": 11112919,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyInstaller",
+    "slug": "cyinstaller",
+    "logo": "assets/projects/cyinstaller/logo-2e98d0e16a.png",
+    "screenshots": [
+      "assets/projects/cyinstaller/view-1-4496d361de.png",
+      "assets/projects/cyinstaller/view-2-36b9ac2642.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyInstaller",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.1.1",
+    "release": {
+      "tag": "v0.1.1",
+      "publishedAt": "2026-11-29T14:32:55Z",
+      "url": "https://github.com/MrMybal/CyInstaller/releases/tag/v0.1.1",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyInstallerStudio-0.1.1-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyInstaller/releases/download/v0.1.1/CyInstallerStudio-0.1.1-linux-x64-setup.run",
+          "bytes": 27116486,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyInstallerStudio-0.1.1-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyInstaller/releases/download/v0.1.1/CyInstallerStudio-0.1.1-linux-x64-portable.zip",
+          "bytes": 27384744,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyInstallerStudio-0.1.1-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyInstaller/releases/download/v0.1.1/CyInstallerStudio-0.1.1-linux-x64.deb",
+          "bytes": 14258100,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyInstallerStudio-0.1.1-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyInstaller/releases/download/v0.1.1/CyInstallerStudio-0.1.1-win-x64-setup.exe",
+          "bytes": 20686336,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyInstallerStudio-0.1.1-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyInstaller/releases/download/v0.1.1/CyInstallerStudio-0.1.1-win-x64-portable.zip",
+          "bytes": 12273726,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyBinaryLAB",
+    "slug": "cybinarylab",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyBinaryLAB",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": null,
+    "version": "0.5.2",
+    "release": {
+      "tag": "v0.5.2",
+      "publishedAt": "2026-11-29T12:19:27Z",
+      "url": "https://github.com/MrMybal/CyBinaryLAB/releases/tag/v0.5.2",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyBinaryLab-0.5.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyBinaryLAB/releases/download/v0.5.2/CyBinaryLab-0.5.2-linux-x64-setup.run",
+          "bytes": 28286565,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyBinaryLab-0.5.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyBinaryLAB/releases/download/v0.5.2/CyBinaryLab-0.5.2-linux-x64-portable.zip",
+          "bytes": 28926261,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyBinaryLab-0.5.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyBinaryLAB/releases/download/v0.5.2/CyBinaryLab-0.5.2-linux-x64.deb",
+          "bytes": 16756956,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyBinaryLab-0.5.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyBinaryLAB/releases/download/v0.5.2/CyBinaryLab-0.5.2-win-x64-setup.exe",
+          "bytes": 22912000,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyBinaryLab-0.5.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyBinaryLAB/releases/download/v0.5.2/CyBinaryLab-0.5.2-win-x64-portable.zip",
+          "bytes": 14500145,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyImageLAB",
+    "slug": "cyimagelab",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cyimagelab/view-1-fb950be3a3.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyImageLAB",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": null,
+    "version": "0.2.1",
+    "release": {
+      "tag": "v0.2.1",
+      "publishedAt": "2026-11-29T18:10:03Z",
+      "url": "https://github.com/MrMybal/CyImageLAB/releases/tag/v0.2.1",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyImageLab-0.2.1-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-0.2.1-linux-x64-setup.run",
+          "bytes": 40190189,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImageLab-linux-x64-websetup.run",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-linux-x64-websetup.run",
+          "bytes": 14734919,
+          "kind": "online",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImageLab-0.2.1-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-0.2.1-linux-x64-portable.zip",
+          "bytes": 40910766,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImageLab-0.2.1-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-0.2.1-linux-x64.deb",
+          "bytes": 24753864,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImageLab-0.2.1-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-0.2.1-win-x64-setup.exe",
+          "bytes": 30631936,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImageLab-win-x64-websetup.exe",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-win-x64-websetup.exe",
+          "bytes": 14731776,
+          "kind": "online",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyImageLab-0.2.1-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyImageLAB/releases/download/v0.2.1/CyImageLab-0.2.1-win-x64-portable.zip",
+          "bytes": 22235868,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyVideoLAB",
+    "slug": "cyvideolab",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cyvideolab/view-1-9604508dd3.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyVideoLAB",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": null,
+    "version": "0.2.3",
+    "release": {
+      "tag": "v0.2.3",
+      "publishedAt": "2026-11-29T18:02:08Z",
+      "url": "https://github.com/MrMybal/CyVideoLAB/releases/tag/v0.2.3",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyVideoLab-0.2.3-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyVideoLAB/releases/download/v0.2.3/CyVideoLab-0.2.3-linux-x64-setup.run",
+          "bytes": 164025529,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyVideoLab-0.2.3-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyVideoLAB/releases/download/v0.2.3/CyVideoLab-0.2.3-linux-x64-portable.zip",
+          "bytes": 166322893,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyVideoLab-0.2.3-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyVideoLAB/releases/download/v0.2.3/CyVideoLab-0.2.3-linux-x64.deb",
+          "bytes": 109566512,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyVideoLab-0.2.3-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyVideoLAB/releases/download/v0.2.3/CyVideoLab-0.2.3-win-x64-setup.exe",
+          "bytes": 183358464,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyVideoLab-0.2.3-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyVideoLAB/releases/download/v0.2.3/CyVideoLab-0.2.3-win-x64-portable.zip",
+          "bytes": 174951507,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyAudioLAB",
+    "slug": "cyaudiolab",
+    "logo": null,
+    "screenshots": [
+      "assets/projects/cyaudiolab/view-1-88d8fda405.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyAudioLAB",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.1.2",
+    "release": {
+      "tag": "v0.1.2",
+      "publishedAt": "2026-11-29T12:08:25Z",
+      "url": "https://github.com/MrMybal/CyAudioLAB/releases/tag/v0.1.2",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyAudioLab-0.1.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyAudioLAB/releases/download/v0.1.2/CyAudioLab-0.1.2-linux-x64-setup.run",
+          "bytes": 45061996,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAudioLab-0.1.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyAudioLAB/releases/download/v0.1.2/CyAudioLab-0.1.2-linux-x64-portable.zip",
+          "bytes": 45505555,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAudioLab-0.1.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyAudioLAB/releases/download/v0.1.2/CyAudioLab-0.1.2-linux-x64.deb",
+          "bytes": 29846104,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAudioLab-0.1.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyAudioLAB/releases/download/v0.1.2/CyAudioLab-0.1.2-win-x64-setup.exe",
+          "bytes": 82568704,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyAudioLab-0.1.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyAudioLAB/releases/download/v0.1.2/CyAudioLab-0.1.2-win-x64-portable.zip",
+          "bytes": 74155648,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyTextLAB",
+    "slug": "cytextlab",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyTextLAB",
+    "showcase": null,
+    "manual": null,
+    "license": "MIT",
+    "status": "IN DEVELOPMENT",
+    "version": "0.2.1",
+    "release": {
+      "tag": "v0.2.1",
+      "publishedAt": "2026-11-28T21:52:33Z",
+      "url": "https://github.com/MrMybal/CyTextLAB/releases/tag/v0.2.1",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyTextLab-0.2.1-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyTextLAB/releases/download/v0.2.1/CyTextLab-0.2.1-linux-x64-setup.run",
+          "bytes": 18611517,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTextLab-0.2.1-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTextLAB/releases/download/v0.2.1/CyTextLab-0.2.1-linux-x64-portable.zip",
+          "bytes": 18863644,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTextLab-0.2.1-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyTextLAB/releases/download/v0.2.1/CyTextLab-0.2.1-linux-x64.deb",
+          "bytes": 9333752,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTextLab-0.2.1-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyTextLAB/releases/download/v0.2.1/CyTextLab-0.2.1-win-x64-setup.exe",
+          "bytes": 52267520,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyTextLab-0.2.1-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyTextLAB/releases/download/v0.2.1/CyTextLab-0.2.1-win-x64-portable.zip",
+          "bytes": 43875278,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyDocLAB",
+    "slug": "cydoclab",
+    "logo": null,
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CyDocLAB",
+    "showcase": null,
+    "manual": null,
+    "license": "Apache-2.0",
+    "status": "IN DEVELOPMENT",
+    "version": "0.1.2",
+    "release": {
+      "tag": "v0.1.2",
+      "publishedAt": "2026-11-29T17:59:58Z",
+      "url": "https://github.com/MrMybal/CyDocLAB/releases/tag/v0.1.2",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyDocLab-0.1.2-linux-x64-setup.run",
+          "url": "https://github.com/MrMybal/CyDocLAB/releases/download/v0.1.2/CyDocLab-0.1.2-linux-x64-setup.run",
+          "bytes": 125003499,
+          "kind": "setup",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocLab-0.1.2-linux-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDocLAB/releases/download/v0.1.2/CyDocLab-0.1.2-linux-x64-portable.zip",
+          "bytes": 126682086,
+          "kind": "portable",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocLab-0.1.2-linux-x64.deb",
+          "url": "https://github.com/MrMybal/CyDocLAB/releases/download/v0.1.2/CyDocLab-0.1.2-linux-x64.deb",
+          "bytes": 95540334,
+          "kind": "deb",
+          "platform": "Linux",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocLab-0.1.2-win-x64-setup.exe",
+          "url": "https://github.com/MrMybal/CyDocLAB/releases/download/v0.1.2/CyDocLab-0.1.2-win-x64-setup.exe",
+          "bytes": 43611136,
+          "kind": "setup",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyDocLab-0.1.2-win-x64-portable.zip",
+          "url": "https://github.com/MrMybal/CyDocLAB/releases/download/v0.1.2/CyDocLab-0.1.2-win-x64-portable.zip",
+          "bytes": 35216400,
+          "kind": "portable",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CySession",
+    "slug": "cysession",
+    "logo": "assets/projects/cysession/logo-f7239efaee.png",
+    "screenshots": [],
+    "repo": "https://github.com/MrMybal/CySession",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": "1.1.0",
+    "release": null
+  },
+  {
+    "id": "Cy_LevelStreamingDynamic",
+    "slug": "cy-levelstreamingdynamic",
+    "logo": "assets/projects/cy-levelstreamingdynamic/logo-f7239efaee.png",
+    "screenshots": [
+      "assets/projects/cy-levelstreamingdynamic/view-1-30e3bceb87.png"
+    ],
+    "repo": "https://github.com/MrMybal/Cy_LevelStreamingDynamic",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "Cy_ISM_Utilities",
+    "slug": "cy-ism-utilities",
+    "logo": "assets/projects/cy-ism-utilities/logo-f7239efaee.png",
+    "screenshots": [
+      "assets/projects/cy-ism-utilities/view-1-137f5a0d7f.png"
+    ],
+    "repo": "https://github.com/MrMybal/Cy_ISM_Utilities",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "Cy_SubSystem",
+    "slug": "cy-subsystem",
+    "logo": "assets/projects/cy-subsystem/logo-f7239efaee.png",
+    "screenshots": [
+      "assets/projects/cy-subsystem/view-1-7f4e69763b.png"
+    ],
+    "repo": "https://github.com/MrMybal/Cy_SubSystem",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "Cy_InstancedStruct",
+    "slug": "cy-instancedstruct",
+    "logo": "assets/projects/cy-instancedstruct/logo-f7239efaee.png",
+    "screenshots": [
+      "assets/projects/cy-instancedstruct/view-1-bef22f468a.png"
+    ],
+    "repo": "https://github.com/MrMybal/Cy_InstancedStruct",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "Cy_DataAsset",
+    "slug": "cy-dataasset",
+    "logo": "assets/projects/cy-dataasset/logo-f7239efaee.png",
+    "screenshots": [
+      "assets/projects/cy-dataasset/view-1-c3ed9d5d8f.png"
+    ],
+    "repo": "https://github.com/MrMybal/Cy_DataAsset",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "Cy_Print",
+    "slug": "cy-print",
+    "logo": "assets/projects/cy-print/logo-f7239efaee.png",
+    "screenshots": [
+      "assets/projects/cy-print/view-1-037da3a53e.png"
+    ],
+    "repo": "https://github.com/MrMybal/Cy_Print",
+    "showcase": null,
+    "manual": null,
+    "license": null,
+    "status": null,
+    "version": null,
+    "release": null
+  },
+  {
+    "id": "CyRSAssistant",
+    "slug": "cyrsassistant",
+    "logo": "assets/projects/cyrsassistant/logo-fbba8d92b3.png",
+    "screenshots": [
+      "assets/projects/cyrsassistant/view-1-4ad7d4a89f.png",
+      "assets/projects/cyrsassistant/view-2-f110b710b1.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyRSAssistant",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyRSAssistant/Documentation.html#/en/start",
+    "license": "GPL-3.0-only",
+    "status": "PROTOTYPE",
+    "version": "0.10.2",
+    "release": {
+      "tag": "v0.10.2",
+      "publishedAt": "2026-11-28T23:38:24Z",
+      "url": "https://github.com/MrMybal/CyRSAssistant/releases/tag/v0.10.2",
+      "prerelease": true,
+      "downloads": [
+        {
+          "name": "CyRSAssistant-0.10.2-windows-x64.zip",
+          "url": "https://github.com/MrMybal/CyRSAssistant/releases/download/v0.10.2/CyRSAssistant-0.10.2-windows-x64.zip",
+          "bytes": 20955435,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CyGameCapture",
+    "slug": "cygamecapture",
+    "logo": "assets/projects/cygamecapture/logo-5cfdbe121e.png",
+    "screenshots": [
+      "assets/projects/cygamecapture/view-1-3fb3acd013.png",
+      "assets/projects/cygamecapture/view-2-a8a42f8545.png"
+    ],
+    "repo": "https://github.com/MrMybal/CyGameCapture",
+    "showcase": null,
+    "manual": "https://mrmybal.github.io/CyGameCapture/Documentation.html#/en/overview",
+    "license": "AGPL-3.0-or-later",
+    "status": "BETA",
+    "version": "0.1.0",
+    "release": {
+      "tag": "v0.1.0",
+      "publishedAt": "2026-09-22T00:18:39Z",
+      "url": "https://github.com/MrMybal/CyGameCapture/releases/tag/v0.1.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "CyGameCapture-0.1.0-Complete-Win64.zip",
+          "url": "https://github.com/MrMybal/CyGameCapture/releases/download/v0.1.0/CyGameCapture-0.1.0-Complete-Win64.zip",
+          "bytes": 38402394,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        },
+        {
+          "name": "CyGameCapture-0.1.0-ReShade-Addon-Win64.zip",
+          "url": "https://github.com/MrMybal/CyGameCapture/releases/download/v0.1.0/CyGameCapture-0.1.0-ReShade-Addon-Win64.zip",
+          "bytes": 4969115,
+          "kind": "archive",
+          "platform": "Windows",
+          "architecture": "x64"
+        }
+      ]
+    }
+  },
+  {
+    "id": "VidzExtractor",
+    "slug": "vidzextractor",
+    "logo": "assets/projects/vidzextractor/logo-1dd6e13fc5.png",
+    "screenshots": [
+      "assets/projects/vidzextractor/view-1-a83c885058.png"
+    ],
+    "repo": "https://github.com/MrMybal/VidzExtractor",
+    "showcase": null,
+    "manual": null,
+    "license": "GPL-3.0-only",
+    "status": null,
+    "version": "1.2.0",
+    "release": {
+      "tag": "v1.2.0",
+      "publishedAt": "2026-11-21T02:17:59Z",
+      "url": "https://github.com/MrMybal/VidzExtractor/releases/tag/v1.2.0",
+      "prerelease": false,
+      "downloads": [
+        {
+          "name": "VidzExtractor-Chrome-1.2.0.zip",
+          "url": "https://github.com/MrMybal/VidzExtractor/releases/download/v1.2.0/VidzExtractor-Chrome-1.2.0.zip",
+          "bytes": 226612,
+          "kind": "archive",
+          "platform": "Browser",
+          "architecture": null
+        },
+        {
+          "name": "VidzExtractor-Firefox-1.2.0.xpi",
+          "url": "https://github.com/MrMybal/VidzExtractor/releases/download/v1.2.0/VidzExtractor-Firefox-1.2.0.xpi",
+          "bytes": 226711,
+          "kind": "archive",
+          "platform": "Browser",
+          "architecture": null
+        }
+      ]
+    }
+  }
+]

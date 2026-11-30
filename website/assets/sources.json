@@ -1,0 +1,1148 @@
+[
+  {
+    "project": "Cy_DataAsset",
+    "local": "assets/projects/cy-dataasset/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy_DataAsset/main/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "Cy_DataAsset",
+    "local": "assets/projects/cy-dataasset/view-1-c3ed9d5d8f.png",
+    "remote": "https://github.com/user-attachments/assets/4e24718e-f781-4138-a1d5-1db87f4a2a9d",
+    "bytes": 124549
+  },
+  {
+    "project": "Cy_InstancedStruct",
+    "local": "assets/projects/cy-instancedstruct/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy_InstancedStruct/main/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "Cy_InstancedStruct",
+    "local": "assets/projects/cy-instancedstruct/view-1-bef22f468a.png",
+    "remote": "https://github.com/user-attachments/assets/3a218961-e672-4a55-84aa-14ab73436a99",
+    "bytes": 108207
+  },
+  {
+    "project": "Cy_ISM_Utilities",
+    "local": "assets/projects/cy-ism-utilities/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy_ISM_Utilities/main/Cy_ISM_Utilities/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "Cy_ISM_Utilities",
+    "local": "assets/projects/cy-ism-utilities/view-1-137f5a0d7f.png",
+    "remote": "https://github.com/user-attachments/assets/7cce4bbd-17ca-4dc6-b173-88e86f78bcfc",
+    "bytes": 304675
+  },
+  {
+    "project": "Cy_LevelStreamingDynamic",
+    "local": "assets/projects/cy-levelstreamingdynamic/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy_LevelStreamingDynamic/main/Cy_Level_Utilities/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "Cy_LevelStreamingDynamic",
+    "local": "assets/projects/cy-levelstreamingdynamic/view-1-30e3bceb87.png",
+    "remote": "https://github.com/user-attachments/assets/4a305f70-971a-49e6-a7bb-528b9b202a9c",
+    "bytes": 362574
+  },
+  {
+    "project": "Cy_Print",
+    "local": "assets/projects/cy-print/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy_Print/main/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "Cy_Print",
+    "local": "assets/projects/cy-print/view-1-037da3a53e.png",
+    "remote": "https://github.com/user-attachments/assets/6bd0e001-a3d9-433b-90f0-42b89f495d6d",
+    "bytes": 76768
+  },
+  {
+    "project": "Cy_SubSystem",
+    "local": "assets/projects/cy-subsystem/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy_SubSystem/main/Cy_SubSystem/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "Cy_SubSystem",
+    "local": "assets/projects/cy-subsystem/view-1-7f4e69763b.png",
+    "remote": "https://github.com/user-attachments/assets/3975d275-0a10-4d24-89bf-2f8a74e6c820",
+    "bytes": 37911
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/logo-bb1f612d59.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/assets/logo-256.png",
+    "bytes": 61495
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/view-1-e0e600847c.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/website/assets/screenshots/overview.webp",
+    "bytes": 89130
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/view-2-b936d7a74a.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/website/assets/screenshots/uv-atlas.webp",
+    "bytes": 100888
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/view-3-6082affbad.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/website/assets/screenshots/materials.webp",
+    "bytes": 95730
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/view-4-b7d641e979.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/website/assets/screenshots/animation.webp",
+    "bytes": 81346
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/view-5-c574cda6d2.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/website/assets/screenshots/points.webp",
+    "bytes": 112872
+  },
+  {
+    "project": "Cy3DView",
+    "local": "assets/projects/cy3dview/view-6-9627816743.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Cy3DView/main/website/assets/screenshots/splats.webp",
+    "bytes": 74378
+  },
+  {
+    "project": "CyAICodex",
+    "local": "assets/projects/cyaicodex/logo-ab205db1e4.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAICodex/main/skills/web/logo-cy-book-transparent.png",
+    "bytes": 64987
+  },
+  {
+    "project": "CyAICodex",
+    "local": "assets/projects/cyaicodex/view-1-6afb81fcc3.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAICodex/main/.CyDocBuild/assets/images/skills-library.jpg",
+    "bytes": 89913
+  },
+  {
+    "project": "CyAICodex",
+    "local": "assets/projects/cyaicodex/view-2-fc31a14d65.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAICodex/main/.CyDocBuild/assets/images/skill-editor.jpg",
+    "bytes": 44953
+  },
+  {
+    "project": "CyAICodex",
+    "local": "assets/projects/cyaicodex/view-3-133ae30b1c.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAICodex/main/.CyDocBuild/assets/images/project-scopes.jpg",
+    "bytes": 61252
+  },
+  {
+    "project": "CyAIOrchestrator",
+    "local": "assets/projects/cyaiorchestrator/logo-a03ba07dbe.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAIOrchestrator/main/cyai/web/cyai-logo.png",
+    "bytes": 1360367
+  },
+  {
+    "project": "CyAIOrchestrator",
+    "local": "assets/projects/cyaiorchestrator/view-1-b9ad3d0cf6.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAIOrchestrator/main/Documentation/DocData/assets/images/conversation-en.png",
+    "bytes": 120376
+  },
+  {
+    "project": "CyAIOrchestrator",
+    "local": "assets/projects/cyaiorchestrator/view-2-f769770d4a.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAIOrchestrator/main/Documentation/DocData/assets/images/task-board-en.png",
+    "bytes": 98430
+  },
+  {
+    "project": "CyAIOrchestrator",
+    "local": "assets/projects/cyaiorchestrator/view-3-9984755137.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAIOrchestrator/main/Documentation/DocData/assets/images/cytools-en.png",
+    "bytes": 68965
+  },
+  {
+    "project": "CyAnnota",
+    "local": "assets/projects/cyannota/logo-cd8bdf9811.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAnnota/main/public/cyannota-logo.png",
+    "bytes": 1021395
+  },
+  {
+    "project": "CyAnnota",
+    "local": "assets/projects/cyannota/view-1-794f2e6ba9.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAnnota/main/docs/screenshots/01-home.png",
+    "bytes": 136344
+  },
+  {
+    "project": "CyAudioLAB",
+    "local": "assets/projects/cyaudiolab/view-1-88d8fda405.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyAudioLAB/main/.CyDocBuild/assets/workbench.png",
+    "bytes": 232471
+  },
+  {
+    "project": "CyCapture",
+    "local": "assets/projects/cycapture/logo-7cbc0424e7.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCapture/main/CyCapture.App/Assets/CyCaptureLogo.png",
+    "bytes": 48867
+  },
+  {
+    "project": "CyCLAPBridge",
+    "local": "assets/projects/cyclapbridge/view-1-a95eaaf935.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCLAPBridge/main/assets/screenshots/studio-en.png",
+    "bytes": 45596
+  },
+  {
+    "project": "CyCode",
+    "local": "assets/projects/cycode/logo-2146e78b46.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCode/main/icons/CyCode.png",
+    "bytes": 414131
+  },
+  {
+    "project": "CyCodeIDE",
+    "local": "assets/projects/cycodeide/logo-2146e78b46.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCodeIDE/main/icons/CyCode.png",
+    "bytes": 414131
+  },
+  {
+    "project": "CyCodeReader",
+    "local": "assets/projects/cycodereader/logo-7bd21a9155.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCodeReader/main/icons/CyCodeReader.png",
+    "bytes": 477661
+  },
+  {
+    "project": "CyCodeReader",
+    "local": "assets/projects/cycodereader/view-1-a645550eb5.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCodeReader/main/Docs/images/editor.png",
+    "bytes": 218427
+  },
+  {
+    "project": "CyCodeReader",
+    "local": "assets/projects/cycodereader/view-2-2011ea9d21.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCodeReader/main/Docs/images/find-replace.png",
+    "bytes": 280301
+  },
+  {
+    "project": "CyCodeReader",
+    "local": "assets/projects/cycodereader/view-3-ff0adaacc9.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCodeReader/main/Docs/images/search-documents.png",
+    "bytes": 346238
+  },
+  {
+    "project": "CyCodeReader",
+    "local": "assets/projects/cycodereader/view-4-6b356cfd26.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyCodeReader/main/Docs/images/compare.png",
+    "bytes": 286843
+  },
+  {
+    "project": "CyColabConnect",
+    "local": "assets/projects/cycolabconnect/logo-5a626e2ef2.svg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyColabConnect/main/frontend/public/favicon.svg",
+    "bytes": 277
+  },
+  {
+    "project": "CyColabConnect",
+    "local": "assets/projects/cycolabconnect/view-1-5a626e2ef2.svg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyColabConnect/main/Documentation/DocData/assets/colabconnect.svg",
+    "bytes": 277
+  },
+  {
+    "project": "CyDaw",
+    "local": "assets/projects/cydaw/logo-125f5cebb4.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDaw/main/resources/branding/cydaw-logo-512.png",
+    "bytes": 215605
+  },
+  {
+    "project": "CyDaw",
+    "local": "assets/projects/cydaw/view-1-e25f9582e1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDaw/main/docs/images/cydaw-studio.png",
+    "bytes": 143246
+  },
+  {
+    "project": "CyDaw",
+    "local": "assets/projects/cydaw/view-2-19e479e28d.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDaw/main/.CyDocBuild/assets/dj-en.png",
+    "bytes": 107009
+  },
+  {
+    "project": "CyDaw",
+    "local": "assets/projects/cydaw/view-3-6aff67fdde.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDaw/main/docs/images/cydaw-colosse.png",
+    "bytes": 88402
+  },
+  {
+    "project": "CyDaw",
+    "local": "assets/projects/cydaw/view-4-0c878e2009.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDaw/main/website/assets/workshop-showcase.png",
+    "bytes": 263842
+  },
+  {
+    "project": "CyDecompilator",
+    "local": "assets/projects/cydecompilator/logo-74de810c8b.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDecompilator/main/app/assets/logo-256.png",
+    "bytes": 58452
+  },
+  {
+    "project": "CyDecompilator",
+    "local": "assets/projects/cydecompilator/view-1-a30b313d2d.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDecompilator/main/website/assets/workspace.png",
+    "bytes": 143060
+  },
+  {
+    "project": "CyDecompilator",
+    "local": "assets/projects/cydecompilator/view-2-9a1dac7f9d.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDecompilator/main/website/assets/project.png",
+    "bytes": 85707
+  },
+  {
+    "project": "CyDecompilator",
+    "local": "assets/projects/cydecompilator/view-3-d0780bec71.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDecompilator/main/website/assets/history.png",
+    "bytes": 83132
+  },
+  {
+    "project": "CyDecompilator",
+    "local": "assets/projects/cydecompilator/view-4-715a3bc343.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDecompilator/main/website/assets/investigation.png",
+    "bytes": 106749
+  },
+  {
+    "project": "CyDoc",
+    "local": "assets/projects/cydoc/logo-dfee18304d.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDoc/main/assets/branding/cydoc-logo-v1.png",
+    "bytes": 1575785
+  },
+  {
+    "project": "CyDoc",
+    "local": "assets/projects/cydoc/view-1-5129a0699a.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDoc/main/website/assets/screenshots/reader-guide.webp",
+    "bytes": 80544
+  },
+  {
+    "project": "CyDoc",
+    "local": "assets/projects/cydoc/view-2-2c7c919911.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyDoc/main/website/assets/screenshots/studio-visual.webp",
+    "bytes": 122604
+  },
+  {
+    "project": "CyEngineHub",
+    "local": "assets/projects/cyenginehub/logo-80aa4da2ac.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyEngineHub/main/assets/branding/cyenginehub-logo.png",
+    "bytes": 480191
+  },
+  {
+    "project": "CyEngineHub",
+    "local": "assets/projects/cyenginehub/view-1-619b407921.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyEngineHub/main/docs/screenshots/engines.png",
+    "bytes": 102799
+  },
+  {
+    "project": "CyEngineHub",
+    "local": "assets/projects/cyenginehub/view-2-ee9202e7d5.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyEngineHub/main/docs/screenshots/project-creation.png",
+    "bytes": 165482
+  },
+  {
+    "project": "CyEngineHub",
+    "local": "assets/projects/cyenginehub/view-3-f9213a0a80.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyEngineHub/main/docs/screenshots/source-conversion.png",
+    "bytes": 188290
+  },
+  {
+    "project": "CyGameCapture",
+    "local": "assets/projects/cygamecapture/logo-5cfdbe121e.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameCapture/main/Resources/Branding/CyGameCapture_Logo_256.png",
+    "bytes": 63700
+  },
+  {
+    "project": "CyGameCapture",
+    "local": "assets/projects/cygamecapture/view-1-3fb3acd013.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameCapture/main/Docs/Images/m1_buffer_inspector.png",
+    "bytes": 106925
+  },
+  {
+    "project": "CyGameCapture",
+    "local": "assets/projects/cygamecapture/view-2-a8a42f8545.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameCapture/main/Docs/Images/m1_capture_tab_two_streams.png",
+    "bytes": 139477
+  },
+  {
+    "project": "CyGameSDK",
+    "local": "assets/projects/cygamesdk/logo-8a995ffd6a.svg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameSDK/main/docs/assets/mark.svg",
+    "bytes": 417
+  },
+  {
+    "project": "CyGameSDK",
+    "local": "assets/projects/cygamesdk/view-1-0701739f5b.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameSDK/main/app/Docs/images/editor-workspace.png",
+    "bytes": 198865
+  },
+  {
+    "project": "CyGameSDK",
+    "local": "assets/projects/cygamesdk/view-2-ac122be83c.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameSDK/main/app/Docs/images/logic-graph.png",
+    "bytes": 105219
+  },
+  {
+    "project": "CyGameSDK",
+    "local": "assets/projects/cygamesdk/view-3-97ebdc6fd1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameSDK/main/app/Docs/images/material-editor.png",
+    "bytes": 287493
+  },
+  {
+    "project": "CyGameSDK",
+    "local": "assets/projects/cygamesdk/view-4-c386462d5f.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGameSDK/main/app/Docs/images/animation-editor.png",
+    "bytes": 146547
+  },
+  {
+    "project": "CyGPUInspector",
+    "local": "assets/projects/cygpuinspector/logo-7011d3049a.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGPUInspector/main/Assets/cygpuinspector-logo-256.png",
+    "bytes": 63228
+  },
+  {
+    "project": "CyGPUInspector",
+    "local": "assets/projects/cygpuinspector/view-1-72192cc2eb.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGPUInspector/main/Assets/screenshots/frame-inspection.png",
+    "bytes": 344061
+  },
+  {
+    "project": "CyGPUInspector",
+    "local": "assets/projects/cygpuinspector/view-2-f22ddb1afe.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGPUInspector/main/Assets/screenshots/continuous-timeline.png",
+    "bytes": 307255
+  },
+  {
+    "project": "CyGPUInspector",
+    "local": "assets/projects/cygpuinspector/view-3-b0e1478266.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyGPUInspector/main/Assets/screenshots/hlsl-editor-light.png",
+    "bytes": 360444
+  },
+  {
+    "project": "CyHub",
+    "local": "assets/projects/cyhub/logo-b67b78eaa0.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyHub/main/assets/icons/cyhub.png",
+    "bytes": 129650
+  },
+  {
+    "project": "CyHub",
+    "local": "assets/projects/cyhub/view-1-1488897673.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyHub/main/Documentation/DocData/assets/catalog.png",
+    "bytes": 104416
+  },
+  {
+    "project": "CyHub",
+    "local": "assets/projects/cyhub/view-2-1488897673.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyHub/main/assets/screenshots/catalog.png",
+    "bytes": 104416
+  },
+  {
+    "project": "CyHub",
+    "local": "assets/projects/cyhub/view-3-e6eb5c91cf.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyHub/main/assets/screenshots/catalogue.png",
+    "bytes": 123574
+  },
+  {
+    "project": "CyHWInfo",
+    "local": "assets/projects/cyhwinfo/view-1-0ca2267c3f.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyHWInfo/main/Documentation/DocData/assets/sensors-en.png",
+    "bytes": 64471
+  },
+  {
+    "project": "CyImageLAB",
+    "local": "assets/projects/cyimagelab/view-1-fb950be3a3.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImageLAB/main/.CyDocBuild/assets/png-structure.png",
+    "bytes": 195033
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/logo-db60ed51f9.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/docs/logo.png",
+    "bytes": 205681
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/view-1-5f8f51b7b8.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/.CyDocBuild/assets/screenshots/viewer-en.png",
+    "bytes": 1759356
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/view-2-987c183a21.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/.CyDocBuild/assets/screenshots/editor-en.png",
+    "bytes": 1661891
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/view-3-540ea12bfa.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/.CyDocBuild/assets/screenshots/develop-en.png",
+    "bytes": 1714289
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/view-4-fe9ebb73be.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/.CyDocBuild/assets/screenshots/black-white-en.png",
+    "bytes": 967759
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/view-5-7e109602f1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/.CyDocBuild/assets/screenshots/effects-en.png",
+    "bytes": 845138
+  },
+  {
+    "project": "CyImgView",
+    "local": "assets/projects/cyimgview/view-6-fbe6cda5a6.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyImgView/main/.CyDocBuild/assets/screenshots/effect-preview-en.png",
+    "bytes": 1519347
+  },
+  {
+    "project": "CyInsights",
+    "local": "assets/projects/cyinsights/logo-72fa3a24b1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInsights/main/Assets/Branding/cyinsights-logo-ui-v1.png",
+    "bytes": 207331
+  },
+  {
+    "project": "CyInsights",
+    "local": "assets/projects/cyinsights/view-1-e0c54943f1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInsights/main/Docs/Images/cyinsights-timeline.png",
+    "bytes": 203462
+  },
+  {
+    "project": "CyInsights",
+    "local": "assets/projects/cyinsights/view-2-69a4311521.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInsights/main/Docs/Images/cyinsights-function-histogram.png",
+    "bytes": 174073
+  },
+  {
+    "project": "CyInsights",
+    "local": "assets/projects/cyinsights/view-3-d9c449f9a9.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInsights/main/Docs/Images/cyinsights-gpu-passes.png",
+    "bytes": 142736
+  },
+  {
+    "project": "CyInstaller",
+    "local": "assets/projects/cyinstaller/logo-2e98d0e16a.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInstaller/main/assets/branding/cyinstaller.png",
+    "bytes": 2064
+  },
+  {
+    "project": "CyInstaller",
+    "local": "assets/projects/cyinstaller/view-1-4496d361de.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInstaller/main/assets/screenshots/wizard-options-en.png",
+    "bytes": 32309
+  },
+  {
+    "project": "CyInstaller",
+    "local": "assets/projects/cyinstaller/view-2-36b9ac2642.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyInstaller/main/assets/screenshots/wizard-welcome-en.png",
+    "bytes": 36748
+  },
+  {
+    "project": "CyMCPHub",
+    "local": "assets/projects/cymcphub/logo-6035d37c46.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMCPHub/main/Documentation/DocData/assets/cymcphub-logo.png",
+    "bytes": 53330
+  },
+  {
+    "project": "CyMCPHub",
+    "local": "assets/projects/cymcphub/view-1-73ece44f02.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMCPHub/main/Documentation/DocData/assets/images/hub-main.png",
+    "bytes": 38731
+  },
+  {
+    "project": "CyMCPSDK",
+    "local": "assets/projects/cymcpsdk/view-1-3affaeeba0.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMCPSDK/main/assets/screenshots/providers-en.png",
+    "bytes": 86358
+  },
+  {
+    "project": "CyMD",
+    "local": "assets/projects/cymd/logo-0e49c75126.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMD/main/public/logo.png",
+    "bytes": 20875
+  },
+  {
+    "project": "CyMD",
+    "local": "assets/projects/cymd/view-1-049ac76714.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMD/main/.CyDocBuild/assets/cymd-live-en.jpg",
+    "bytes": 64685
+  },
+  {
+    "project": "CyMD",
+    "local": "assets/projects/cymd/view-2-7208a753ac.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMD/main/.CyDocBuild/assets/cymd-split-en.jpg",
+    "bytes": 93871
+  },
+  {
+    "project": "CyMD",
+    "local": "assets/projects/cymd/view-3-d6b3ca5d09.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyMD/main/.CyDocBuild/assets/cymd-read-en.jpg",
+    "bytes": 60207
+  },
+  {
+    "project": "CyModelHub",
+    "local": "assets/projects/cymodelhub/logo-c85bf60ab3.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyModelHub/main/assets/branding/cymodelhub-icon.png",
+    "bytes": 39359
+  },
+  {
+    "project": "CyModelHub",
+    "local": "assets/projects/cymodelhub/view-1-a62c4a85a5.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyModelHub/main/docs/screenshots/models.png",
+    "bytes": 121573
+  },
+  {
+    "project": "CyRevision",
+    "local": "assets/projects/cyrevision/logo-d2b229d8a7.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRevision/main/src/CyRevision.Desktop/Assets/Branding/cyrevision-cy-simple-badge-transparent.png",
+    "bytes": 1184325
+  },
+  {
+    "project": "CyRevision",
+    "local": "assets/projects/cyrevision/view-1-b95304c172.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRevision/main/docs/images/workspace-v2.png",
+    "bytes": 178081
+  },
+  {
+    "project": "CyRevision",
+    "local": "assets/projects/cyrevision/view-2-7bcece2475.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRevision/main/docs/images/history-v2.png",
+    "bytes": 199695
+  },
+  {
+    "project": "CyRevision",
+    "local": "assets/projects/cyrevision/view-3-4f7b4e2024.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRevision/main/docs/images/split-diff-v2.png",
+    "bytes": 183181
+  },
+  {
+    "project": "CyRSAssistant",
+    "local": "assets/projects/cyrsassistant/logo-fbba8d92b3.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRSAssistant/main/assets/cyrsassistant-logo-turquoise.png",
+    "bytes": 1110568
+  },
+  {
+    "project": "CyRSAssistant",
+    "local": "assets/projects/cyrsassistant/view-1-4ad7d4a89f.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRSAssistant/main/assets/screenshots/chat-preview.png",
+    "bytes": 89482
+  },
+  {
+    "project": "CyRSAssistant",
+    "local": "assets/projects/cyrsassistant/view-2-f110b710b1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyRSAssistant/main/assets/screenshots/connection-preview.png",
+    "bytes": 29846
+  },
+  {
+    "project": "CySession",
+    "local": "assets/projects/cysession/logo-f7239efaee.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CySession/main/Plugins/CySession/Resources/Icon128.png",
+    "bytes": 12699
+  },
+  {
+    "project": "CySynck",
+    "local": "assets/projects/cysynck/view-1-effd58a11d.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CySynck/main/assets/screenshots/desktop-0.41.0.png",
+    "bytes": 51159
+  },
+  {
+    "project": "CySynck",
+    "local": "assets/projects/cysynck/view-2-fc4f8518eb.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CySynck/main/assets/screenshots/assistant-0.41.0.png",
+    "bytes": 73520
+  },
+  {
+    "project": "CyTask",
+    "local": "assets/projects/cytask/logo-ec52f603cc.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTask/main/assets/branding/cytask-logo.png",
+    "bytes": 310190
+  },
+  {
+    "project": "CyTask",
+    "local": "assets/projects/cytask/view-1-5fd0ac0d83.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTask/main/assets/screenshots/tasks-compact.png",
+    "bytes": 144984
+  },
+  {
+    "project": "CyTask",
+    "local": "assets/projects/cytask/view-2-3b0da75d84.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTask/main/assets/screenshots/kanban.png",
+    "bytes": 206688
+  },
+  {
+    "project": "CyTask",
+    "local": "assets/projects/cytask/view-3-2b88e0ae87.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTask/main/assets/screenshots/team-chat.png",
+    "bytes": 131346
+  },
+  {
+    "project": "CyTask",
+    "local": "assets/projects/cytask/view-4-f386be26ec.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTask/main/assets/screenshots/tasks-light.png",
+    "bytes": 144842
+  },
+  {
+    "project": "CyTools_AIChat",
+    "local": "assets/projects/cytools-aichat/logo-c3bf79ae28.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AIChat/main/app/assets/branding/logo.png",
+    "bytes": 1040354
+  },
+  {
+    "project": "CyTools_AIChat",
+    "local": "assets/projects/cytools-aichat/view-1-c2283eaea6.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AIChat/main/website/assets/showcase/conversation.webp",
+    "bytes": 46598
+  },
+  {
+    "project": "CyTools_AIChat",
+    "local": "assets/projects/cytools-aichat/view-2-ceccbfe365.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AIChat/main/website/assets/showcase/providers.webp",
+    "bytes": 42568
+  },
+  {
+    "project": "CyTools_AIChat",
+    "local": "assets/projects/cytools-aichat/view-3-9633d018e2.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AIChat/main/website/assets/showcase/speech.webp",
+    "bytes": 38186
+  },
+  {
+    "project": "CyTools_AudioLibrary",
+    "local": "assets/projects/cytools-audiolibrary/logo-2c53876c61.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioLibrary/main/app/assets/branding/logo.png",
+    "bytes": 1103107
+  },
+  {
+    "project": "CyTools_AudioLibrary",
+    "local": "assets/projects/cytools-audiolibrary/view-1-6df65a2659.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioLibrary/main/website/assets/showcase/library.webp",
+    "bytes": 170756
+  },
+  {
+    "project": "CyTools_AudioLibrary",
+    "local": "assets/projects/cytools-audiolibrary/view-2-4511025d51.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioLibrary/main/website/assets/showcase/queue.webp",
+    "bytes": 59298
+  },
+  {
+    "project": "CyTools_AudioStudio",
+    "local": "assets/projects/cytools-audiostudio/logo-c3f0d1081c.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioStudio/main/app/assets/branding/logo.png",
+    "bytes": 985578
+  },
+  {
+    "project": "CyTools_AudioStudio",
+    "local": "assets/projects/cytools-audiostudio/view-1-b30baf4b83.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioStudio/main/website/assets/showcase/editor.webp",
+    "bytes": 92074
+  },
+  {
+    "project": "CyTools_AudioStudio",
+    "local": "assets/projects/cytools-audiostudio/view-2-5ea7b51985.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioStudio/main/website/assets/showcase/compressor.webp",
+    "bytes": 99020
+  },
+  {
+    "project": "CyTools_AudioStudio",
+    "local": "assets/projects/cytools-audiostudio/view-3-b30193ba59.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_AudioStudio/main/website/assets/showcase/generation.webp",
+    "bytes": 22102
+  },
+  {
+    "project": "CyTools_MeshStudio",
+    "local": "assets/projects/cytools-meshstudio/logo-944fd1a90e.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_MeshStudio/main/app/assets/branding/logo.png",
+    "bytes": 1161826
+  },
+  {
+    "project": "CyTools_MeshStudio",
+    "local": "assets/projects/cytools-meshstudio/view-1-63a62d550f.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_MeshStudio/main/website/assets/showcase/viewer.webp",
+    "bytes": 58842
+  },
+  {
+    "project": "CyTools_MeshStudio",
+    "local": "assets/projects/cytools-meshstudio/view-2-460d1d7869.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_MeshStudio/main/website/assets/showcase/reconstruction.webp",
+    "bytes": 57666
+  },
+  {
+    "project": "CyTools_MeshStudio",
+    "local": "assets/projects/cytools-meshstudio/view-3-bb186d9407.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_MeshStudio/main/website/assets/showcase/pbr.webp",
+    "bytes": 55328
+  },
+  {
+    "project": "CyTools_PersonaRP",
+    "local": "assets/projects/cytools-personarp/logo-41a5b1f9ed.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_PersonaRP/main/app/assets/branding/logo.png",
+    "bytes": 1004235
+  },
+  {
+    "project": "CyTools_PersonaRP",
+    "local": "assets/projects/cytools-personarp/view-1-5a25643da8.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_PersonaRP/main/website/assets/showcase/character.webp",
+    "bytes": 38814
+  },
+  {
+    "project": "CyTools_PersonaRP",
+    "local": "assets/projects/cytools-personarp/view-2-9b2f40c0d7.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_PersonaRP/main/website/assets/showcase/worlds.webp",
+    "bytes": 42236
+  },
+  {
+    "project": "CyTools_PersonaRP",
+    "local": "assets/projects/cytools-personarp/view-3-07adc054c4.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_PersonaRP/main/website/assets/showcase/voice.webp",
+    "bytes": 50734
+  },
+  {
+    "project": "CyTools_Storyboard",
+    "local": "assets/projects/cytools-storyboard/logo-bdb6ff6ff1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_Storyboard/main/app/assets/branding/logo.png",
+    "bytes": 1061379
+  },
+  {
+    "project": "CyTools_Storyboard",
+    "local": "assets/projects/cytools-storyboard/view-1-07aea0c853.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_Storyboard/main/website/assets/showcase/board.webp",
+    "bytes": 145118
+  },
+  {
+    "project": "CyTools_Storyboard",
+    "local": "assets/projects/cytools-storyboard/view-2-997c384766.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_Storyboard/main/website/assets/showcase/layout.webp",
+    "bytes": 96232
+  },
+  {
+    "project": "CyTools_Storyboard",
+    "local": "assets/projects/cytools-storyboard/view-3-ed23cd6034.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_Storyboard/main/website/assets/showcase/images.webp",
+    "bytes": 56718
+  },
+  {
+    "project": "CyTools_Subtitle",
+    "local": "assets/projects/cytools-subtitle/view-1-76ae459726.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_Subtitle/main/website/assets/showcase/workspace.webp",
+    "bytes": 55206
+  },
+  {
+    "project": "CyTools_Subtitle",
+    "local": "assets/projects/cytools-subtitle/view-2-e60ec76da4.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_Subtitle/main/website/assets/showcase/editor.webp",
+    "bytes": 57420
+  },
+  {
+    "project": "CyTools_VideoStudio",
+    "local": "assets/projects/cytools-videostudio/view-1-1037c4ff7f.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_VideoStudio/main/assets/screenshots/windows-video.png",
+    "bytes": 38364
+  },
+  {
+    "project": "CyTools_VideoStudio",
+    "local": "assets/projects/cytools-videostudio/view-2-1037c4ff7f.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_VideoStudio/main/app/Documentation/DocData/assets/transcode-workspace.png",
+    "bytes": 38364
+  },
+  {
+    "project": "CyTools_VideoStudio",
+    "local": "assets/projects/cytools-videostudio/view-3-6f01e3ee40.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyTools_VideoStudio/main/assets/screenshots/windows-components-fr.png",
+    "bytes": 36039
+  },
+  {
+    "project": "CyToolsCore",
+    "local": "assets/projects/cytoolscore/logo-c21a2d8b42.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyToolsCore/main/Assets/Branding/cytoolscore-logo-blue-outline-tools.png",
+    "bytes": 1050759
+  },
+  {
+    "project": "CyUEDIFF",
+    "local": "assets/projects/cyuediff/logo-0014f02904.svg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUEDIFF/main/site/assets/mark.svg",
+    "bytes": 421
+  },
+  {
+    "project": "CyUEDIFF",
+    "local": "assets/projects/cyuediff/view-1-d7ce1c51bc.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUEDIFF/main/site/assets/screenshots/overview-en.png",
+    "bytes": 167596
+  },
+  {
+    "project": "CyUEDIFF",
+    "local": "assets/projects/cyuediff/view-2-d74d504339.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUEDIFF/main/site/assets/screenshots/blueprint-en.png",
+    "bytes": 101921
+  },
+  {
+    "project": "CyUEDIFF",
+    "local": "assets/projects/cyuediff/view-3-bde7a7b121.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUEDIFF/main/site/assets/screenshots/textures-en.png",
+    "bytes": 84737
+  },
+  {
+    "project": "CyUI",
+    "local": "assets/projects/cyui/logo-4b5d7c3ba6.svg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUI/main/site/assets/mark.svg",
+    "bytes": 301
+  },
+  {
+    "project": "CyUI",
+    "local": "assets/projects/cyui/view-1-3217b353b7.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUI/main/docs/screenshots/mid-grey.png",
+    "bytes": 69010
+  },
+  {
+    "project": "CyUI",
+    "local": "assets/projects/cyui/view-2-aaff759c58.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUI/main/docs/screenshots/audio-views.png",
+    "bytes": 89256
+  },
+  {
+    "project": "CyUI",
+    "local": "assets/projects/cyui/view-3-70f78c190a.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUI/main/docs/screenshots/audio-analysis.png",
+    "bytes": 153054
+  },
+  {
+    "project": "CyUI",
+    "local": "assets/projects/cyui/view-4-01241194cb.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUI/main/docs/screenshots/audio-spectral.png",
+    "bytes": 219170
+  },
+  {
+    "project": "CyUrium",
+    "local": "assets/projects/cyurium/logo-fc254d0268.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUrium/main/assets/branding/urium-logo.png",
+    "bytes": 302250
+  },
+  {
+    "project": "CyUrium",
+    "local": "assets/projects/cyurium/view-1-01ee771a86.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyUrium/main/docs/screenshots/dark.png",
+    "bytes": 51786
+  },
+  {
+    "project": "CyVideoLAB",
+    "local": "assets/projects/cyvideolab/view-1-9604508dd3.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVideoLAB/main/Documentation/DocData/assets/timeline-en.png",
+    "bytes": 47256
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/logo-77faa33e17.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/assets/branding/cyvr-player-logo-orange-coral-v1.png",
+    "bytes": 1253644
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/view-1-69243df448.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/docs/images/playback.png",
+    "bytes": 628704
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/view-2-381b3a6096.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/docs/images/library.png",
+    "bytes": 205107
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/view-3-aaa6341955.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/docs/images/image-quality.png",
+    "bytes": 136936
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/view-4-b5421faa96.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/docs/images/cinema.png",
+    "bytes": 140779
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/view-5-3ca74ba9a1.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/docs/images/subtitles.png",
+    "bytes": 107467
+  },
+  {
+    "project": "CyVR_Player",
+    "local": "assets/projects/cyvr-player/view-6-39d9e83fbb.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_Player/main/docs/images/window-controls.png",
+    "bytes": 114163
+  },
+  {
+    "project": "CyVR_QuestDev",
+    "local": "assets/projects/cyvr-questdev/logo-6bd9a83bd8.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_QuestDev/main/assets/branding/cyvr-questdev-logo-gradient.png",
+    "bytes": 1179616
+  },
+  {
+    "project": "CyVR_QuestDev",
+    "local": "assets/projects/cyvr-questdev/view-1-c7c604e678.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_QuestDev/main/docs/images/console.png",
+    "bytes": 231247
+  },
+  {
+    "project": "CyVR_QuestDev",
+    "local": "assets/projects/cyvr-questdev/view-2-5a7720f2a4.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_QuestDev/main/docs/images/metrics-curves.png",
+    "bytes": 116985
+  },
+  {
+    "project": "CyVR_QuestDev",
+    "local": "assets/projects/cyvr-questdev/view-3-0634c29917.jpg",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_QuestDev/main/docs/images/showcase-en.jpg",
+    "bytes": 100135
+  },
+  {
+    "project": "CyVR_UI",
+    "local": "assets/projects/cyvr-ui/view-1-a251ddccc0.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_UI/main/docs/images/catalogue-2d.png",
+    "bytes": 223284
+  },
+  {
+    "project": "CyVR_UI",
+    "local": "assets/projects/cyvr-ui/view-2-db814d7f74.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyVR_UI/main/docs/images/editor.png",
+    "bytes": 241364
+  },
+  {
+    "project": "CyWinTask",
+    "local": "assets/projects/cywintask/logo-a57a3297dc.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyWinTask/main/Assets/cywintask-logo-transparent.png",
+    "bytes": 1053551
+  },
+  {
+    "project": "CyWinTask",
+    "local": "assets/projects/cywintask/view-1-2908262d58.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyWinTask/main/docs/screenshots/performance.png",
+    "bytes": 5289030
+  },
+  {
+    "project": "CyWinTask",
+    "local": "assets/projects/cywintask/view-2-b193094501.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/CyWinTask/main/docs/screenshots/processes.png",
+    "bytes": 5289030
+  },
+  {
+    "project": "localmesh-engine_zml",
+    "local": "assets/projects/localmesh-engine-zml/view-1-a750cb4db4.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/localmesh-engine_zml/main/assets/banner.png",
+    "bytes": 650133
+  },
+  {
+    "project": "localmesh-engine_zml",
+    "local": "assets/projects/localmesh-engine-zml/view-2-39e670854f.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/localmesh-engine_zml/main/assets/photo-projection.webp",
+    "bytes": 205664
+  },
+  {
+    "project": "localmesh-engine_zml",
+    "local": "assets/projects/localmesh-engine-zml/view-3-ca27dd4e7b.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/localmesh-engine_zml/main/assets/four-views.png",
+    "bytes": 573193
+  },
+  {
+    "project": "localmesh-engine_zml",
+    "local": "assets/projects/localmesh-engine-zml/view-4-86bace9052.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/localmesh-engine_zml/main/assets/gallery.png",
+    "bytes": 1418279
+  },
+  {
+    "project": "Shaderixel",
+    "local": "assets/projects/shaderixel/logo-14612448a6.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Shaderixel/main/assets/logo.png",
+    "bytes": 189100
+  },
+  {
+    "project": "Shaderixel",
+    "local": "assets/projects/shaderixel/view-1-ee4877d19f.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Shaderixel/main/website/media/layers-en.webp",
+    "bytes": 195466
+  },
+  {
+    "project": "Shaderixel",
+    "local": "assets/projects/shaderixel/view-2-ad97c33b91.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Shaderixel/main/website/media/effect-lab-en.webp",
+    "bytes": 159362
+  },
+  {
+    "project": "Shaderixel",
+    "local": "assets/projects/shaderixel/view-3-aff7e06ba2.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Shaderixel/main/website/media/material-en.webp",
+    "bytes": 166902
+  },
+  {
+    "project": "Shaderixel",
+    "local": "assets/projects/shaderixel/view-4-4f52257355.webp",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Shaderixel/main/website/media/ui-toolkit.webp",
+    "bytes": 75450
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/logo-f3840122ae.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/shaderixframe-logo-orange-sombre.png",
+    "bytes": 845137
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/view-1-e7155da377.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/docs/screenshots/editing.png",
+    "bytes": 533682
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/view-2-6cae272032.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/docs/screenshots/layer-graph.png",
+    "bytes": 402458
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/view-3-5229c838f8.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/docs/screenshots/shader-graph.png",
+    "bytes": 288802
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/view-4-7f133bb4bf.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/docs/screenshots/color-grading.png",
+    "bytes": 363996
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/view-5-98ea85bfad.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/docs/screenshots/audio-dsp.png",
+    "bytes": 419683
+  },
+  {
+    "project": "ShaderixFrame",
+    "local": "assets/projects/shaderixframe/view-6-152297d897.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/ShaderixFrame/main/docs/screenshots/motion-design.png",
+    "bytes": 212631
+  },
+  {
+    "project": "Syrnck",
+    "local": "assets/projects/syrnck/view-1-609034c58d.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/Syrnck/main/assets/readme/manual-en.png",
+    "bytes": 107636
+  },
+  {
+    "project": "VidzExtractor",
+    "local": "assets/projects/vidzextractor/logo-1dd6e13fc5.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/VidzExtractor/main/icons/128.png",
+    "bytes": 7413
+  },
+  {
+    "project": "VidzExtractor",
+    "local": "assets/projects/vidzextractor/view-1-a83c885058.png",
+    "remote": "https://raw.githubusercontent.com/MrMybal/VidzExtractor/main/assets/screenshots/vidz-extracteur-hls.png",
+    "bytes": 23090
+  },
+  {
+    "project": "zml_win",
+    "local": "assets/projects/zml-win/view-1-ae92a7e3ae.png",
+    "remote": "https://raw.githubusercontent.com/zml/zml.github.io/refs/heads/main/docs-assets/zml-banner.png",
+    "bytes": 888197
+  }
+]

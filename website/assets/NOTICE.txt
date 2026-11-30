@@ -1,0 +1,1 @@
+Project logos and application captures are reproduced from the public project repositories listed in sources.json. Their original authorship, licenses and notices remain applicable. Adaptations identify their upstream projects in the catalogue. No application interface was fabricated.
