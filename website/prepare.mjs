@@ -73,7 +73,7 @@ for (let offset=0; offset<projects.length; offset+=6) {
     const showcase = await check(source.showcase[0] || old?.showcase);
     const manual = await check(source.manual[0] || old?.manual || (p.id==='CyUI' ? 'https://mrmybal.github.io/CyUI/Documentation/Documentation.html#/en/overview' : null));
     const plainHeader = header.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ');
-    const license = plainHeader.match(/AGPL-3\.0(?:-or-later|-only)?|GPL-3\.0(?:-or-later|-only)?|Apache-2\.0|MIT|BSD-3-Clause/i)?.[0] || (/GNU GPL v3|GNU GPL v3\.0/i.test(plainHeader) ? 'GPL-3.0' : null);
+    const license = plainHeader.match(/\b(?:AGPL-3\.0(?:-or-later|-only)?|GPL-3\.0(?:-or-later|-only)?|Apache-2\.0|MIT|BSD-3-Clause)\b/i)?.[0] || (/GNU GPL v3|GNU GPL v3\.0/i.test(plainHeader) ? 'GPL-3.0' : null);
     const status = plainHeader.match(/ALPHA\s*[—-]\s*EXPERIMENTAL|EXPERIMENTAL PROTOTYPE|DEVELOPMENT PREVIEW|IN DEVELOPMENT|Active development|PROTOTYPE|EXPERIMENTAL|ALPHA|BETA|\bRELEASE\b/i)?.[0]?.toUpperCase() || null;
     let version = plainHeader.match(/(?:version|version[s]?|IDE version|Source version|Library and Desktop Tool|Core package)\s+(\d+\.\d+(?:\.\d+)?(?:[\w.\-]+)?)/i)?.[1] || plainHeader.match(/\b(\d+\.\d+\.\d+(?:[-.][\w.-]+)?)\b/)?.[1] || null;
     const release = prepareRelease(source,p);

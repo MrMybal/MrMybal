@@ -6,7 +6,15 @@
 
 <p align="center"><strong><a href="https://mrmybal.github.io/MrMybal/showcases.html">All 73 repositories & showcases</a></strong> · <a href="https://mrmybal.github.io/MrMybal/downloads.html">Installers & downloads</a><br>English · <a href="https://mrmybal.github.io/MrMybal/?lang=fr">Français</a></p>
 
-<p align="center"><a href="https://mrmybal.github.io/MrMybal/projects/shaderixel.html"><img src="website/assets/projects/shaderixel/view-1-ee4877d19f.webp" width="800" alt="Shaderixel application workspace"></a></p>
+<p align="center"><a href="https://mrmybal.github.io/MrMybal/projects/cyhub.html"><img src="website/assets/projects/cyhub/logo-b67b78eaa0.png" width="96" height="96" alt="CyHub logo"></a></p>
+
+<h2 align="center">Start with CyHub</h2>
+
+<p align="center"><strong>Download, install and update your applications from one place.</strong><br>CyHub is the desktop entry point to the ecosystem: browse the catalogue, install applications and keep them up to date.<br><sub>Windows x64 · Linux x64 · Development preview</sub></p>
+
+<p align="center"><a href="https://mrmybal.github.io/MrMybal/projects/cyhub.html#downloads"><strong>Download CyHub</strong></a> · <a href="https://mrmybal.github.io/MrMybal/projects/cyhub.html">Discover CyHub</a></p>
+
+<p align="center"><a href="https://mrmybal.github.io/MrMybal/projects/cyhub.html"><img src="website/assets/projects/cyhub/view-1-1488897673.png" width="800" alt="CyHub desktop catalogue with installed applications and updates"></a></p>
 
 ## Explore the catalogue
 
@@ -19,7 +27,7 @@
 
 The **[complete showcase](https://mrmybal.github.io/MrMybal/showcases.html)** includes every project, including repositories without a separate website. Search by name or use the collection filters. Individual pages bring together original logos, available screenshots, source repositories, documentation and published releases. The catalogue is available in English and French.
 
-## Featured projects
+## More project highlights
 
 <table>
 <tr>
@@ -36,13 +44,13 @@ The **[complete showcase](https://mrmybal.github.io/MrMybal/showcases.html)** in
 </tr>
 </table>
 
-[Explore all projects](https://mrmybal.github.io/MrMybal/showcases.html) · [Browse published downloads](https://mrmybal.github.io/MrMybal/downloads.html)
+[Explore all projects](https://mrmybal.github.io/MrMybal/showcases.html) · [Install and update with CyHub](https://mrmybal.github.io/MrMybal/projects/cyhub.html#downloads)
 
 ## Install and update
 
 **[CyHub](https://mrmybal.github.io/MrMybal/projects/cyhub.html)** provides a desktop catalogue of the ecosystem, compatible batch installations and application updates through **[CyInstaller](https://mrmybal.github.io/MrMybal/projects/cyinstaller.html)**. CyInstaller also provides a shared installation and maintenance engine for developers distributing their applications.
 
-The **[downloads page](https://mrmybal.github.io/MrMybal/downloads.html)** links to installers, portable packages and platform archives from public GitHub releases. Each project page lists the available files with their version, platform, size and release notes. Availability and requirements vary by project; consult the published release notes before choosing a package.
+Start with **[CyHub](https://mrmybal.github.io/MrMybal/projects/cyhub.html#downloads)** for application installation and updates. The **[downloads page](https://mrmybal.github.io/MrMybal/downloads.html)** also provides individual installers, portable packages and platform archives from public GitHub releases. Each project page lists the available files with their version, platform, size and release notes. Availability and requirements vary by project; consult the published release notes before choosing a package.
 
 ---
 
